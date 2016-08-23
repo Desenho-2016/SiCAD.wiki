@@ -48,20 +48,24 @@ Muitos alunos universitários se queixam por não conseguirem encontrar tempo pa
 
 ####2.2 Instrução do Problema
               
-O problema de |Afeta | Cujo impacto é|  Uma boa solução seria 
--------------------|-----------|--------------------|-----------------------------    
-Falta de planejamento e gerenciamento do tempo| O aprendizado dos alunos | Diminuição no rendimento acadêmico e possível desligamento ou abandono da universidade | Um sistema de Planejamento e Gerenciamento de estudos
-
-######_Tabela 1: Tabela de descrição do problema._
+| O problema de         | Falta de planejamento e gerenciamento do tempo  investido nos estudos                   |
+|-----------------------|-----------------------------------------------------------------------------------------|
+| Afeta                 | O aprendizado dos alunos                                                                |
+| Cujo impacto é        | Diminuição no rendimento acadêmico e possível  desligamento ou abandono da universidade |
+| Uma boa solução seria | Um sistema de Planejamento e Gerenciamento de estudos.
+                                  |
+######_Tabela 1: Descrição do problema._
 
 
 ####2.3. Instrução de Posição do Produto 
 
-Para | Que | O “Nome da Aplicação” | Que | Diferente de | Nosso produto
------|-----|-----------------------|-----|--------------|--------------- 
-Alunos da Universidade de Brasília Campus Gama | Necessitam de uma ferramenta para se planejarem e gerenciarem melhor
-seu tempo | Contém uma solução para o planejamento e gerenciamento de tempo investido nos estudos| Motiva os alunos a
-se empenharem melhor universidade a fim de atingirem melhores resultados |         |É um produto que visa aprimorar o rendimento acadêmico dos alunos
+| Para                  | Alunos da Universidade de Brasília Campus Gama                                              |
+|-----------------------|---------------------------------------------------------------------------------------------|
+| Que                   | Necessitam de uma ferramenta para se planejarem e  gerenciarem melhorseu tempo              |
+| O “Nome da Aplicação” | Contém uma solução para o planejamento e gerenciamento  de tempo investido nos estudos      |
+| Que                   | Motiva os alunos ase empenharem melhor universidade a  fim de atingirem melhores resultados |
+| Diferente de          |                                                                                             |
+| Nosso produto         | É um produto que visa aprimorar o rendimento acadêmico  dos alunos                          |
 
 ######_Tabela 2: Sentença de posição do produto._
 
@@ -70,21 +74,19 @@ se empenharem melhor universidade a fim de atingirem melhores resultados |      
 ####3.1. Resumo do Usuário
 
 
-Nome | Descrição | Responsabilidades | Envolvido
------|-----------|-------------------| ---------
-Aluno|Utilizar as ferramentas de planejamento de estudos e monitoramento de desempenho|
-Terá responsabilidade de utilizar o sistema de modo correto, inserindo informações corretas quando solicitado, e realizando todas as etapas para um melhor resultado|Administrador do sistema
+| Nome  | Descrição                                                                         |
+|-------|-----------------------------------------------------------------------------------|
+| Aluno | Utiliza as ferramentas de planejamento de estudos e monitoramento de desempenho. |
 
-######_Tabela 3: Tabela de resumo do usuário._
+######_Tabela 3: Resumo dos usuários._
 
 ####3.2. Resumo da Parte Envolvida 
 
-Nome|Descrição|Responsabilidades
-----|---------|-----------------
-Equipe de Desenvolvimento|Estudantes da Universidade de Brasília da unidade Gama da disciplina Desenho de Software|
-Criação e desenvolvimento, gestão do projeto
+| Nome                              | Descrição                                                                                                                      |
+|-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| Equipe de Planejamento e Execução | Equipe formada por quatro estudantes da disciplina Desenho de Software,  ministrada no campus Gama da Universidade de Brasília ||
 
-######_Tabela 4: Tabela de resumo da parte envolvida._
+######_Tabela 4: Resumo da parte envolvida._
 
 ####3.3  Ambiente do Usuário
 Sistema será usado em computadores (Desktops ou Notebooks);
@@ -92,15 +94,31 @@ Com o objetivo de proporcionar ao Estudante um ambiente fácil e simples de util
 
 ####3.4. Perfis dos Envolvidos
 
-######_Tabela 5: Tabela da Equipe de Desenvolvimento._
+3.4.1. Equipe de Planejamento, Controle e Execução do projeto
+
+| Representantes    | Nicácio Arruda Bezerra Neto Ruan Herculano Nawe Sabryna de Sousa Pedro Sales                                                                                                                                                                                                                                                                                                                                                                                 |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição         | Equipe responsável pelo Planejamento, Controle e Execução do projeto                                                                                                                                                                                                                                                                                                                                                                                         |
+| Tipo              | Estudantes da Universidade de Brasília na Unidade Gama da disciplina de Desenho de Software.                                                                                                                                                                                                                                                                                                                                                                 |
+| Responsabilidades | Identificação das necessidades Definição dos objetivos Estudos de viabilidade Busca de alternativas Identificação de restrições, premissas e riscos Definição do escopo do projeto e atividades Elaboração de documentos/artefatos  Cumprimento das atividades planejadas Monitoramento e controle das atividades Adaptação dos planos às mudanças Entrega de produtos intermediários Verificação da qualidade do projeto Entrega do resultado/produto final |
+| Envolvimento      | Alto             
+
+######_Tabela 5: Perfil da Equipe de Planejamento, Controle e Execução do projeto._
 
 ####3.5. Perfis dos Usuários
 
-######_Tabela 6: Tabela dos Funcionários do Jardim Botânico._
+| Representantes    | Alunos da Universidade de Brasília Campus Gama                                                                                                   |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| Descrição         | Alunos da Universidade que desejam monitorar seu desempenho, bem como, planejar seus estudos.                                                    |
+| Tipo              | Qualquer aluno da Universidade de Brasília, campus Gama                                                                                          |
+| Responsabilidades | Utilizar o software de forma adequada Entrar em contato com a equipe de planejamento, controle e execução em caso de dúvidas Avaliar o software. |
+| Envolvimento      | Baixo    
+
+######_Tabela 6: Perfil dos Usuários._
 
 ####3.6. Principais Necessidades da Parte do Usuário
 
-######_Tabela 7: Tabela das principais necessidades da parte do usuário._
+######_Tabela 7: Principais necessidades da parte do usuário._
 
 ####3.7. Alternativas e Concorrência
 
