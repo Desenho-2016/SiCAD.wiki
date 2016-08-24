@@ -38,8 +38,9 @@ Pensando nisso a equipe XXXX pretende desenvolver um software para suprir essa d
 ###2. Posicionamento 
 
 ####2.1 Oportunidade de Negócios
-A Universidade de Brasília, depreende muitos recursos na manutenção de seus cursos e de seus alunos. Entretanto, muitos alunos tem desistido dos cursos, outros tem sido desligados por baixo rendimento acadêmico ou até mesmo não conseguir cumprir a quantidade de créditos necessária por ano. Esta realidade está presente em toda universidade, inclusive nos campus descentralizados, como no Campus Gama. Um sistema de planejamento de estudos é de suma importância para uma melhor gestão de tempo em função do esforço necessário para cada disciplina, onde através de um planejamento correto, é possível otimizar o tempo de estudos, para ganhar mais tempo livre.
-Muitos alunos universitários se queixam por não conseguirem encontrar tempo para realizar todas as tarefas que desejam (estudar e ter vida social). Este problema afeta a vida acadêmica dos estudantes, visto que, podem negligenciar os estudos para realizar outras atividades. Uma ferramenta de planejamento pode sanar muitos problemas deste nicho, e um sistema de avaliação de desempenho pode motivar os alunos a buscarem um maior empenho nas disciplinas cursadas.  
+A Universidade de Brasília, depreende muitos recursos na manutenção de seus cursos e de seus alunos. Entretanto, muitos alunos tem desistido dos cursos, outros tem sido desligados por baixo rendimento acadêmico ou até mesmo não conseguir cumprir a quantidade de créditos necessária por ano. Esta realidade está presente em toda universidade, inclusive nos campus descentralizados, como no Campus Gama. Os alunos frequentemente tem baixo rendimento quando não tomam conhecimento do nível de dificuldade da disciplina, e do método de avaliação aplicado. A divulgação de informações de desempenho dos alunos nas disciplinas, como por exemplo, média geral, média por prova, pode auxiliar os alunos a se prepararem para as avaliações, visto que saberão o nível de dificuldade das avaliações.
+Um sistema de compartilhamento dessas informações pode auxiliar os alunos que pretendem se matricular nas disciplinas e pode melhorar a divulgação entre todos os alunos.
+  
 
 ####2.2 Instrução do Problema
               
