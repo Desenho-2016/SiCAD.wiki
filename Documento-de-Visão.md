@@ -39,17 +39,16 @@ Pensando nisso a equipe XXXX pretende desenvolver um software para suprir essa d
 
 ####2.1 Oportunidade de Negócios
 A Universidade de Brasília, depreende muitos recursos na manutenção de seus cursos e de seus alunos. Entretanto, muitos alunos tem desistido dos cursos, outros tem sido desligados por baixo rendimento acadêmico ou até mesmo não conseguir cumprir a quantidade de créditos necessária por ano. Esta realidade está presente em toda universidade, inclusive nos campus descentralizados, como no Campus Gama. Os alunos frequentemente tem baixo rendimento quando não tomam conhecimento do nível de dificuldade da disciplina, e do método de avaliação aplicado. A divulgação de informações de desempenho dos alunos nas disciplinas, como por exemplo, média geral, média por prova, pode auxiliar os alunos a se prepararem para as avaliações, visto que saberão o nível de dificuldade das avaliações.
-Um sistema de compartilhamento dessas informações pode auxiliar os alunos que pretendem se matricular nas disciplinas e pode melhorar a divulgação entre todos os alunos.
+Um sistema de compartilhamento dessas informações pode auxiliar os alunos que pretendem se matricular nas disciplinas e pode melhorar o alcance das informações a todos os alunos interessados.
   
 
 ####2.2 Instrução do Problema
               
-| O problema de         | Falta de planejamento e gerenciamento do tempo  investido nos estudos                   |
+| O problema de         | Falta de uma ferramenta para compartilhamento e visualização de informações             |
 |-----------------------|-----------------------------------------------------------------------------------------|
-| Afeta                 | O aprendizado dos alunos                                                                |
+| Afeta                 | Alunos que não tiveram acesso as informações                                            |
 | Cujo impacto é        | Diminuição no rendimento acadêmico e possível  desligamento ou abandono da universidade |
-| Uma boa solução seria | Um sistema de Planejamento e Gerenciamento de estudos.
-                                  |
+| Uma boa solução seria | Um sistema de Pcompartihamento e divulgação do desempenho dos alunos                    |
 ######_Tabela 1: Descrição do problema._
 
 
