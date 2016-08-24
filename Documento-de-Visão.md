@@ -2,7 +2,7 @@
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 19/08|1.0|Principais tópicos do documento|Nicácio Arruda
-
+23/08|1.1|Complementação de tópicos e acréscimo de tabelas|Nicácio Arruda
 ----
 
 ###Sumário
@@ -26,17 +26,14 @@ Data | Versão | Descrição | Autor |
 
 ###1. Introdução
 Este documento tem como objetivo a descrição das principais características do (Nome da aplicação), demonstrando o objetivo do software em questão, a fim de construir uma visão do produto a ser desenvolvido.
+
 ####1.1. Propósito
-O sistema consiste num software que realiza o planejamento e o monitoramento de desempenho de alunos da Universidade de Brasília. mais precisamente, os alunos situados no campus Gama.
-Este sistema se propõe a oferecer ferramentas que auxiliem o aluno no planejamento de seus estudos, bem como no monitoramento de seu rendimento por meio de gráficos dos mais variados tipos e tabelas, podendo assim representar de maneira mais significativa os dados para o usuário alvo do sistema.
-  
+O sistema consiste num software que realiza  o monitoramento de desempenho de alunos da Universidade de Brasília. mais precisamente, os alunos situados no campus Gama.
+Este sistema se propõe a oferecer ferramentas que auxiliem o aluno no planejamento de seus estudos, bem como no monitoramento de seu rendimento acadêmico.
+ 
 ####1.2. Escopo
-
-####1.3. Referências
-
-####1.4. Visão Geral
-O documento está organizado em tópicos, onde cada tópico apresenta sub-tópicos que tem a função de explicar com clareza desde o principio até a última etapa dos requisitos e funcionalidades que o projeto virá a ter. O tópico Introdução possui: Finalidade, Escopo e Visão Geral.
-Seguindo de Posicionamento, que possui os sub-tópicos: Oportunidade de Negócios, Descrição do Problema e Sentença de Posição do Produto. Seguindo vem o tópico Descrições dos envolvidos e dos usuários com três sub-tópicos com o intuito de esclarecer as necessidades e o caminho que cada usuário ira percorrer no uso do programa.
+Os alunos da Universidade de Brasília, campus Gama, tem a necessidade de receber informações sobre as disciplinas que cursam ou que pretendem cursar, dentre as informações que necessitam, destacam-se, as notas obtidas pelos alunos dos semestres anteriores, métodos de avaliação e os níveis de dificuldade das provas. Normalmente os alunos trocam essas informações entre si conversando, porém muitos alunos não conseguem ter acesso a essas informações. 
+Pensando nisso a equipe XXXX pretende desenvolver um software para suprir essa demanda de informações,  essa divulgação acontecerá através de um web-site colaborativo, onde os alunos poderão contribuir com seus colegas e comparar seu desempenho com os demais.
 	 	 	
 ###2. Posicionamento 
 
@@ -59,9 +56,9 @@ Muitos alunos universitários se queixam por não conseguirem encontrar tempo pa
 
 | Para                  | Alunos da Universidade de Brasília Campus Gama                                              |
 |-----------------------|---------------------------------------------------------------------------------------------|
-| Que                   | Necessitam de uma ferramenta para se planejarem e  gerenciarem melhorseu tempo              |
-| O “Nome da Aplicação” | Contém uma solução para o planejamento e gerenciamento  de tempo investido nos estudos      |
-| Que                   | Motiva os alunos ase empenharem melhor universidade a  fim de atingirem melhores resultados |
+| Que                   | Necessitam de uma ferramenta para compartilhar informações             |
+| O “Nome da Aplicação” | Contém uma solução para o campartilhamento colaborativo de informações      |
+| Que                   | Motiva os alunos a compartilhar as informações sobre as disciplinas e notas |
 | Diferente de          |                                                                                             |
 | Nosso produto         | É um produto que visa aprimorar o rendimento acadêmico  dos alunos                          |
 
@@ -74,7 +71,7 @@ Muitos alunos universitários se queixam por não conseguirem encontrar tempo pa
 
 | Nome  | Descrição                                                                         |
 |-------|-----------------------------------------------------------------------------------|
-| Aluno | Utiliza as ferramentas de planejamento de estudos e monitoramento de desempenho. |
+| Aluno | Aluno que deseja compartilhar e receber informações e experiência obtida nas disciplinas |
 
 ######_Tabela 3: Resumo dos usuários._
 
@@ -107,9 +104,9 @@ Com o objetivo de proporcionar ao Estudante um ambiente fácil e simples de util
 
 | Representantes    | Alunos da Universidade de Brasília Campus Gama                                                                                                   |
 |-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição         | Alunos da Universidade que desejam monitorar seu desempenho, bem como, planejar seus estudos.                                                    |
+| Descrição         | Alunos da Universidade que desejam compartilhar e receber informações sobre as disciplinas, bem como comparar seu desempenho com os outros alunos | 
 | Tipo              | Qualquer aluno da Universidade de Brasília, campus Gama                                                                                          |
-| Responsabilidades | Utilizar o software de forma adequada Entrar em contato com a equipe de planejamento, controle e execução em caso de dúvidas Avaliar o software. |
+| Responsabilidades | Utilizar o software de forma adequada, colaborar com informações verídicas, entrar em contato com a equipe de planejamento, controle e execução em caso de dúvidas ou problemas, avaliar o software. |
 | Envolvimento      | Baixo    
 
 ######_Tabela 6: Perfil dos Usuários._
