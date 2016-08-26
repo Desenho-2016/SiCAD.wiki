@@ -5,7 +5,7 @@ Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 19/08|1.0|Principais tópicos do documento|Nicácio Arruda
 23/08|1.1|Complementação de tópicos e acréscimo de tabelas|Nicácio Arruda
-26/08|1.2|Complementação de tópicos, correção de textos|Nicácio Arruda
+26/08|1.2|Complementação de tópicos, correção de textos e correção do sumário|Nicácio Arruda
 ----
 
 
