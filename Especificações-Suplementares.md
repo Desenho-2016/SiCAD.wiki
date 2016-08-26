@@ -6,9 +6,8 @@ Data | Versão | Descrição | Autor |
 
 ### Introdução
 Este documento tem a finalidade de documentar todos os requisitos do SICAD que não estão presentes no documento de casos de uso.
+
 ### Funcionalidade
-
-
 
 #### Registro e tratamento de erros
 #### Regras de Negócio 
@@ -19,19 +18,28 @@ Todos os cenários de utilização requerem autenticação do usuário.
 * Cores que frequentemente são associadas a formas comuns de daltonismo não devem ser utilizadas
 * A fluidez do sistema é um ponto primordial na utilização, o usuário não quer ter problemas com travamentos, e deseja ter uma experiencia positiva durante o uso. 
 * O tempo de resposta de uma requisição há um administrador do sistema, para a funcionalidade de edição de disciplinas não deve ser superior a  dois dias.
+
 ### Confiabilidade
 #### Facilidade de Recuperação
-
 #### Desempenho
 ### Manutenibilidade
+#### Adaptabilidade
 #### Facilidade de configuração
 O sistema irá se reconfigurar de acordo com a plataforma utilizada pelo usuário. No caso de dispositivos móveis, o web-site terá suas dimensões configuradas para o melhor ajuste sobre a tela do dispositivo.
+#### Restrições de Implementação
+A equipe de desenvolvimento do projeto SiCAD projetou uma solução utilizando a tecnologia RubyonRails, essa decisão foi motivada pela questão do curto prazo para desenvolvimento, e a questão da baixa curva de aprendizagem dessa tecnologia.
+
+
+### Interface
+#### Hardware e inerface de interesse
+
+#### Interface de software
+
 ### Regras de Domínio (de negócio) Específicas da Aplicação
 | ID | Regra | Mutabilidade | Fonte |
 |----|-------|--------------|-------|
 |    |       |              |       |
-#### Restrições de Implementação
-A equipe de desenvolvimento do projeto SiCAD projetou uma solução utilizando a tecnologia RubyonRails, essa decisão foi motivada pela questão do curto prazo para desenvolvimento, e a questão da baixa curva de aprendizagem dessa tecnologia.
+
 
 #### Restrições de Prazo
 O projeto SiCAD deve ser implementado durante a disciplina de Desenho de Software, por esse motivo, esse projeto tem um prazo definido para entrega no dia 21/11/2016.
