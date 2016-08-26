@@ -1,9 +1,13 @@
+## Documento de Visão
+## Versão <1.2>
 ### Histórico de Revisão
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 19/08|1.0|Principais tópicos do documento|Nicácio Arruda
 23/08|1.1|Complementação de tópicos e acréscimo de tabelas|Nicácio Arruda
+26/08|1.2|Complementação de tópicos, correção de textos|Nicácio Arruda
 ----
+
 
 ###Sumário
 [1. Introdução](#1-introdução)
@@ -25,7 +29,7 @@ Data | Versão | Descrição | Autor |
 ----
 
 ###1. Introdução
-Este documento tem como objetivo a descrição das principais características do (Nome da aplicação), demonstrando o objetivo do software em questão, a fim de construir uma visão do produto a ser desenvolvido.
+Este documento tem como objetivo a descrição das principais características do SiCAD, demonstrando o objetivo do software em questão, a fim de construir uma visão do produto a ser desenvolvido.
 
 ####1.1. Propósito
 O sistema consiste num software que realiza  o monitoramento de desempenho de alunos da Universidade de Brasília. mais precisamente, os alunos situados no campus Gama.
@@ -33,12 +37,15 @@ Este sistema se propõe a oferecer ferramentas que auxiliem o aluno no planejame
  
 ####1.2. Escopo
 Os alunos da Universidade de Brasília, campus Gama, tem a necessidade de receber informações sobre as disciplinas que cursam ou que pretendem cursar, dentre as informações que necessitam, destacam-se, as notas obtidas pelos alunos dos semestres anteriores, métodos de avaliação e os níveis de dificuldade das provas. Normalmente os alunos trocam essas informações entre si conversando, porém muitos alunos não conseguem ter acesso a essas informações. 
-Pensando nisso a equipe XXXX pretende desenvolver um software para suprir essa demanda de informações,  essa divulgação acontecerá através de um web-site colaborativo, onde os alunos poderão contribuir com seus colegas e comparar seu desempenho com os demais.
+Pensando nisso a equipe de desenvolvimento do projeto SiCAD pretende desenvolver um software para suprir essa demanda de informações,  essa divulgação acontecerá através de um web-site colaborativo, onde os alunos poderão contribuir com seus colegas e comparar seu desempenho com os demais.
 	 	 	
 ###2. Posicionamento 
 
 ####2.1 Oportunidade de Negócios
-A Universidade de Brasília, depreende muitos recursos na manutenção de seus cursos e de seus alunos. Entretanto, muitos alunos tem desistido dos cursos, outros tem sido desligados por baixo rendimento acadêmico ou até mesmo não conseguir cumprir a quantidade de créditos necessária por ano. Esta realidade está presente em toda universidade, inclusive nos campus descentralizados, como no Campus Gama. Os alunos frequentemente tem baixo rendimento quando não tomam conhecimento do nível de dificuldade da disciplina, e do método de avaliação aplicado. A divulgação de informações de desempenho dos alunos nas disciplinas, como por exemplo, média geral, média por prova, pode auxiliar os alunos a se prepararem para as avaliações, visto que saberão o nível de dificuldade das avaliações.
+A Universidade de Brasília, depreende muitos recursos na manutenção de seus cursos e de seus alunos. Entretanto, muitos alunos tem desistido dos cursos, outros tem sido desligados por baixo rendimento acadêmico ou até mesmo não conseguir cumprir a quantidade de créditos necessária por ano. Esta realidade está presente em toda universidade, inclusive nos campus descentralizados, como no Campus Gama. Os alunos frequentemente tem baixo rendimento quando não tomam conhecimento do nível de dificuldade da disciplina, e do método de avaliação aplicado. 
+
+A divulgação de informações de desempenho dos alunos nas disciplinas, como por exemplo, média geral, média por prova, pode auxiliar os alunos a se prepararem para as avaliações, visto que saberão o nível de dificuldade das avaliações.
+
 Um sistema de compartilhamento dessas informações pode auxiliar os alunos que pretendem se matricular nas disciplinas e pode melhorar o alcance das informações a todos os alunos interessados.
   
 
@@ -84,8 +91,8 @@ Um sistema de compartilhamento dessas informações pode auxiliar os alunos que 
 ######_Tabela 4: Resumo da parte envolvida._
 
 ####3.3  Ambiente do Usuário
-Sistema será usado em computadores (Desktops ou Notebooks);
-Com o objetivo de proporcionar ao Estudante um ambiente fácil e simples de utilização, para que qualquer aluno que esteja usando pela primeira vez não venha apresentar dificuldades em utilizar as funcionalidades do sistema, a aplicação será distribuída via download, sendo que após o download poderá ser executada em computadores e notebooks.
+
+Sistema será usado em qualquer dispositivo que possua conexão com a internet, além de um browser. Dentro desse contexto, enquadram-se Computadores, Notebooks, SmartFones, Tablets, entre outros.
 
 ####3.4. Perfis dos Envolvidos
 
