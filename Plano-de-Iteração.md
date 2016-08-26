@@ -29,10 +29,13 @@ Início| Término | Atividade | Responsável |
 Nome | Descrição do Artefato | Responsável
 :---:|:---------------------:|:----------:
 Cronograma || Sabryna
-Documento de Visão || Nicácio Arruda
+Documento de Visão || Nicácio Arruda e Sabryna Sousa
 Plano de Iteração || Sabryna Sousa
 Diagrama de Casos de Uso || Pedro Sales
 Especificação de Casos de Uso || Pedro Sales
+Regras de Negócio || Ruan Nawe
+Especificação Suplementar || Nicáco Arruda
+Glossário || Ruan Nawe
 
 
 ### 2.2 Fase de Elaboração
