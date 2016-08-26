@@ -4,3 +4,4 @@
 2. [Plano de Iteração](https://github.com/Desenho-2016/Desenho/wiki/Plano-de-Itera%C3%A7%C3%A3o)
 3. [Regras de Negócio](https://github.com/Desenho-2016/Desenho/wiki/Regras-do-neg%C3%B3cio)
 4. [Caso de Uso]
+5. [Glossário](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio)
