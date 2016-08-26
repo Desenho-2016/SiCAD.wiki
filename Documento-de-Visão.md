@@ -12,9 +12,9 @@ Data | Versão | Descrição | Autor |
 ###Sumário
 [1. Introdução](#1-introdução)
 
->[1.1. Propósito](#1.1.-propósito)
+>[1.1 Propósito](#1.1.-propósito)
 
->[1.2. Escopo](#1.2-escopo)
+>[1.2 Escopo](#1.2-escopo)
 
 [2. Posicionamento](#2-posicionamento)
 
@@ -22,29 +22,29 @@ Data | Versão | Descrição | Autor |
 
 >[2.2 Instrução do Problema](#2.2-instrução-do-problema-1)
 
->[2.3. Instrução de Posição do Produto](#2.3-instrução-de-proposição-do-produto-1) 
+>[2.3 Instrução de Posição do Produto](#2.3-instrução-de-proposição-do-produto-1) 
 
 [3. Descrições da Parte Envolvida e do Usuário](#3-descrições-da-parte-envolvida-e-do-usuário)
 
->[3.1. Resumo do Usuário](#3.1-resumo-do-usuário)
+>[3.1 Resumo do Usuário](#3.1-resumo-do-usuário)
 
->[3.2. Resumo da Parte Envolvida](#3.2-resumo-da-parte-envolvida)
+>[3.2 Resumo da Parte Envolvida](#3.2-resumo-da-parte-envolvida)
 
 >[3.3 Ambiente do Usuário](#3.3-ambiente-do-usuário)
 
->[3.4. Perfis dos Envolvidos](#3.4-perfis-dos-envolvidas)
+>[3.4 Perfis dos Envolvidos](#3.4-perfis-dos-envolvidas)
 
->>[3.4.1. Equipe de Planejamento, Controle e Execução do projeto](#3.4.1-equipe-de-planejamento,-controle-e-execução)
+>>[3.4.1 Equipe de Planejamento, Controle e Execução do projeto](#3.4.1-equipe-de-planejamento,-controle-e-execução)
 
->[3.5. Perfis dos Usuários](#3.5-perfis-dos-usuários)
+>[3.5 Perfis dos Usuários](#3.5-perfis-dos-usuários)
 
->[3.6. Principais Necessidades da Parte do Usuário](#3.6-principais-necessidades-da-parte-do-usuário)
+>[3.6 Principais Necessidades da Parte do Usuário](#3.6-principais-necessidades-da-parte-do-usuário)
 
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
 
->[4.1. Perspectiva do Produto](#4.1-perspectiva-do-produto)
+>[4.1 Perspectiva do Produto](#4.1-perspectiva-do-produto)
 
->[4.2. Resumo das Capacidades](#4.2-resumo-das-capacidades)
+>[4.2 Resumo das Capacidades](#4.2-resumo-das-capacidades)
 
 [5. Recursos do Produto](#5-recursos-do-produto)
 
@@ -57,11 +57,11 @@ Data | Versão | Descrição | Autor |
 ###1. Introdução
 Este documento tem como objetivo a descrição das principais características do SiCAD, demonstrando o objetivo do software em questão, a fim de construir uma visão do produto a ser desenvolvido.
 
-####1.1. Propósito
+####1.1 Propósito
 O sistema consiste num software que realiza  o monitoramento de desempenho de alunos da Universidade de Brasília. mais precisamente, os alunos situados no campus Gama.
 Este sistema se propõe a oferecer ferramentas que auxiliem o aluno no planejamento de seus estudos, bem como no monitoramento de seu rendimento acadêmico.
  
-####1.2. Escopo
+####1.2 Escopo
 Os alunos da Universidade de Brasília, campus Gama, tem a necessidade de receber informações sobre as disciplinas que cursam ou que pretendem cursar, dentre as informações que necessitam, destacam-se, as notas obtidas pelos alunos dos semestres anteriores, métodos de avaliação e os níveis de dificuldade das provas. Normalmente os alunos trocam essas informações entre si conversando, porém muitos alunos não conseguem ter acesso a essas informações. 
 Pensando nisso a equipe de desenvolvimento do projeto SiCAD pretende desenvolver um software para suprir essa demanda de informações,  essa divulgação acontecerá através de um web-site colaborativo, onde os alunos poderão contribuir com seus colegas e comparar seu desempenho com os demais.
 	 	 	
@@ -85,7 +85,7 @@ Um sistema de compartilhamento dessas informações pode auxiliar os alunos que 
 ######_Tabela 1: Descrição do problema._
 
 
-####2.3. Instrução de Posição do Produto 
+####2.3 Instrução de Posição do Produto 
 
 | Para                  | Alunos da Universidade de Brasília Campus Gama                                              |
 |-----------------------|---------------------------------------------------------------------------------------------|
@@ -99,7 +99,7 @@ Um sistema de compartilhamento dessas informações pode auxiliar os alunos que 
 
 ###3. Descrições da Parte Envolvida e do Usuário
 
-####3.1. Resumo do Usuário
+####3.1 Resumo do Usuário
 
 
 | Nome  | Descrição                                                                         |
@@ -108,7 +108,7 @@ Um sistema de compartilhamento dessas informações pode auxiliar os alunos que 
 
 ######_Tabela 3: Resumo dos usuários._
 
-####3.2. Resumo da Parte Envolvida 
+####3.2 Resumo da Parte Envolvida 
 
 | Nome                              | Descrição                                                                                                                      |
 |-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
@@ -120,9 +120,9 @@ Um sistema de compartilhamento dessas informações pode auxiliar os alunos que 
 
 Sistema será usado em qualquer dispositivo que possua conexão com a internet, além de um browser. Dentro desse contexto, enquadram-se Computadores, Notebooks, SmartFones, Tablets, entre outros.
 
-####3.4. Perfis dos Envolvidos
+####3.4 Perfis dos Envolvidos
 
-3.4.1. Equipe de Planejamento, Controle e Execução do projeto
+3.4.1 Equipe de Planejamento, Controle e Execução do projeto
 
 | Representantes    | Nicácio Arruda Bezerra Neto Ruan Herculano Nawe Sabryna de Sousa Pedro Sales                                                                                                                                                                                                                                                                                                                                                                                 |
 |-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -133,7 +133,7 @@ Sistema será usado em qualquer dispositivo que possua conexão com a internet, 
 
 ######_Tabela 5: Perfil da Equipe de Planejamento, Controle e Execução do projeto._
 
-####3.5. Perfis dos Usuários
+####3.5 Perfis dos Usuários
 
 | Representantes    | Alunos da Universidade de Brasília Campus Gama                                                                                                   |
 |-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -144,15 +144,15 @@ Sistema será usado em qualquer dispositivo que possua conexão com a internet, 
 
 ######_Tabela 6: Perfil dos Usuários._
 
-####3.6. Principais Necessidades da Parte do Usuário
+####3.6 Principais Necessidades da Parte do Usuário
 
 ######_Tabela 7: Principais necessidades da parte do usuário._
 
-####3.7. Alternativas e Concorrência
+####3.7 Alternativas e Concorrência
 
 ###4. Visão Geral do Produto 
-####4.1. Perspectiva do Produto
-####4.2. Resumo das Capacidades
+####4.1 Perspectiva do Produto
+####4.2 Resumo das Capacidades
 
 ###5. Recursos do Produto 
 O sistema irá possuir ferramentas de gestão e planejamento de horas que se basearão nas disciplinas e atividades que o aluno pretende realizar. 
