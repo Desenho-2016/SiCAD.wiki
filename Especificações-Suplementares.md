@@ -20,6 +20,9 @@ Todos os cenários de utilização requerem autenticação do usuário.
 * O tempo de resposta de uma requisição há um administrador do sistema, para a funcionalidade de edição de disciplinas não deve ser superior a  dois dias.
 
 ### Confiabilidade
+O sistema não deve possibilitar a inclusão e a publicação de informações de natureza caluniosa, que venham causar danos morais ou danos a imagem e reputação das pessoas. Para que esse tipo de informação não seja compartilhada no sistema, um administrador do sistema realizará avaliação as informações prestadas pelos usuários do sistema.
+
+As informações prestadas no sistema não serão imputadas a quaisquer usuários. Toda informação será disponibilizada anônimamente.
 #### Facilidade de Recuperação
 #### Desempenho
 ### Manutenibilidade
