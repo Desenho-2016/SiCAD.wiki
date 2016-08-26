@@ -20,9 +20,7 @@ Data | Versão | Descrição | Autor |
 
 [5. Recursos do Produto](#5-recursos-do-produto)
 
-[6. Restrições](#6-restrições)
-
-[7. Intervalos de Qualidade](#7-intervalos-de-qualidade)
+[6. Requisitos não funcionais](#6-requisitos-não-funcionais)
 
 [8. Referências](#8-referências)
 
@@ -64,7 +62,7 @@ Um sistema de compartilhamento dessas informações pode auxiliar os alunos que 
 | Para                  | Alunos da Universidade de Brasília Campus Gama                                              |
 |-----------------------|---------------------------------------------------------------------------------------------|
 | Que                   | Necessitam de uma ferramenta para compartilhar informações             |
-| O “Nome da Aplicação” | Contém uma solução para o campartilhamento colaborativo de informações      |
+| O SiCAD | Contém uma solução para o campartilhamento colaborativo de informações      |
 | Que                   | Motiva os alunos a compartilhar as informações sobre as disciplinas e notas |
 | Diferente de          |                                                                                             |
 | Nosso produto         | É um produto que visa aprimorar o rendimento acadêmico  dos alunos                          |
@@ -132,17 +130,11 @@ Sistema será usado em qualquer dispositivo que possua conexão com a internet, 
 O sistema irá possuir ferramentas de gestão e planejamento de horas que se basearão nas disciplinas e atividades que o aluno pretende realizar. 
 O sistema possuirá ferramentas de monitoramento de desempenho que se basearão nas notas que o aluno obtiver nas disciplinas, e a visualização destes resultados será efetuada através de tabelas e gráficos de desempenho. 
 
-###6. Restrições
 
-###7. Intervalos de Qualidade 
-####7.1. Restrições de Implementação
-####7.2. Requisitos de sistema
-####7.3. Requisitos de Design
-####7.4. Requisitos de Portabilidade
-####7.5. Requisitos de Confiança
-####7.6. Requisitos de Privacidade 
+###6. Restrições e Requisitos não funcionais 
+Estes requisitos encontram-se no [Documento de Especificações Suplementares](https://github.com/Desenho-2016/Desenho/wiki/Especifica%C3%A7%C3%B5es-Suplementares)
 
-###8. Referências do Documento
+###7. Referências do Documento
 
 IBM Knowledge Center: Gerenciando e Compondo os Requisitos - Trabalhando no Web Client - Definindo Requisitos - Documento de Visão / Rational Team Concert. Disponível em: http://www.ibm.com/support/knowledgecenter/SSCP65_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lang=pt-br. Acessado em: 22/08/2016 - 14:46
 
