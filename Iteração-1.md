@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor |
 
 ## 1. Introdução
 
-Este documento tem como objetivo descrever as tarefas a serem realizadas na fase de Concepção do Sistema de Compartilhamento e Avaliação de Desempenho (SiCAD) .
+Este documento tem como objetivo descrever as tarefas a serem realizadas durante a iteração 1 na fase de Concepção do Sistema de Compartilhamento e Avaliação de Desempenho (SiCAD).
 
 ## 2. Plano
 
@@ -25,7 +25,7 @@ Início| Término | Atividade | Responsável |
 #### 2.2 Artefatos Produzidos
 
 Nome | Descrição do Artefato | Responsável
-:---:|:---------------------:|:----------:
+:---:|---------------------|:----------:
 Cronograma |Ferramenta de gestão que contém detalhamento das atividades a serem realizadas| Sabryna
 Documento de Visão |Fornece uma visão geral do projeto para todos os envolvidos| Nicácio Arruda e Sabryna Sousa
 Plano de Iteração |Planejamento das atividades divididas em iterações| Sabryna Sousa
