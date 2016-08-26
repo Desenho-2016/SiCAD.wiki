@@ -10,19 +10,19 @@ Data | Versão | Descrição | Autor |
 
 
 ###Sumário
-[1. Introdução](#1-introdução)
+[1. Introdução](#1-introdução-1)
 
->[1.1. Propósito](#1.1-propósito)
+>[1.1. Propósito](#1.1-propósito-1)
 
->[1.2. Escopo](#1.2-escopo)
+>[1.2. Escopo](#1.2-escopo-1)
 
-[2. Posicionamento](#2-posicionamento)
+[2. Posicionamento](#2-posicionamento-1)
 
->[2.1 Oportunidade de Negócios](#2.1-oportunidade-de-negócios)
+>[2.1 Oportunidade de Negócios](#2.1-oportunidade-de-negócios-1)
 
->[2.2 Instrução do Problema](#2.2-instrução-do-problema)
+>[2.2 Instrução do Problema](#2.2-instrução-do-problema-1)
 
->[2.3. Instrução de Posição do Produto](#2.3-instrução-de-proposição-do-produto) 
+>[2.3. Instrução de Posição do Produto](#2.3-instrução-de-proposição-do-produto-1) 
 
 [3. Descrições da Parte Envolvida e do Usuário](#3-descrições-da-parte-envolvida-e-do-usuário)
 
