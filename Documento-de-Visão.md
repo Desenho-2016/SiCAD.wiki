@@ -36,9 +36,9 @@ Data | Versão | Descrição | Autor |
 
 >>[3.4.1. Equipe de Planejamento, Controle e Execução do projeto](#3.4.1-equipe-de-planejamento,-controle-e-execução)
 
-3.5. Perfis dos Usuários
+>[3.5. Perfis dos Usuários](#3.5-perfis-dos-usuários)
 
-3.6. Principais Necessidades da Parte do Usuário
+>[3.6. Principais Necessidades da Parte do Usuário](#3.6-principais-necessidades-da-parte-do-usuário)
 
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
 
