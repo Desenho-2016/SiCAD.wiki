@@ -12,7 +12,7 @@ Data | Versão | Descrição | Autor |
 ###Sumário
 [1. Introdução](#1-introdução)
 
->[1.1 Propósito](#1.1.-propósito)
+>[1.1 Propósito](#11-propósito)
 
 >[1.2 Escopo](#1.2-escopo)
 
