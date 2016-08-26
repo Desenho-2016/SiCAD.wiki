@@ -11,13 +11,23 @@ Data | Versão | Descrição | Autor |
 
 ###Sumário
 [1. Introdução](#1-introdução)
-
+>[1.1. Propósito](#1.1-propósito)
+>[1.2. Escopo](#1.2-escopo)
 [2. Posicionamento](#2-posicionamento)
-
+>[2.1 Oportunidade de Negócios](#2.1-oportunidade-de-negócios)
+>[2.2 Instrução do Problema](#2.2-instrução-do-problema)
+>[2.3. Instrução de Posição do Produto](#2.3-instrução-de-proposição-do-produto) 
 [3. Descrições da Parte Envolvida e do Usuário](#3-descrições-da-parte-envolvida-e-do-usuário)
-
+>[3.1. Resumo do Usuário](#3.1-resumo-do-usuário)
+>[3.2. Resumo da Parte Envolvida](#3.2-resumo-da-parte-envolvida)
+>[3.3 Ambiente do Usuário](#3.3-ambiente-do-usuário)
+>[3.4. Perfis dos Envolvidos](#3.4-perfis-dos-envolvidas)
+>>[3.4.1. Equipe de Planejamento, Controle e Execução do projeto](#3.4.1-equipe-de-planejamento,-controle-e-execução)
+3.5. Perfis dos Usuários
+3.6. Principais Necessidades da Parte do Usuário
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
-
+>[4.1. Perspectiva do Produto](#4.1-perspectiva-do-produto)
+>[4.2. Resumo das Capacidades](#4.2-resumo-das-capacidades)
 [5. Recursos do Produto](#5-recursos-do-produto)
 
 [6. Requisitos não funcionais](#6-requisitos-não-funcionais)
