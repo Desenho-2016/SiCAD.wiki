@@ -2,6 +2,7 @@
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 24/08|0.1|Versão Inicial| Sabryna Sousa |
+26/08|0.2|Cronograma de atividades, artefatos produzidos e critérios de avaliação| Sabryna Sousa |
 
 ## 1. Introdução
 
@@ -26,13 +27,13 @@ Início| Término | Atividade | Responsável |
 Nome | Descrição do Artefato | Responsável
 :---:|:---------------------:|:----------:
 Cronograma |Ferramenta de gestão que contém detalhamento das atividades a serem realizadas| Sabryna
-Documento de Visão || Nicácio Arruda e Sabryna Sousa
-Plano de Iteração || Sabryna Sousa
-Diagrama de Casos de Uso || Pedro Sales
-Especificação de Casos de Uso || Pedro Sales
-Regras de Negócio || Ruan Nawe
-Especificação Suplementar || Nicáco Arruda
-Glossário || Ruan Nawe
+Documento de Visão |Fornece uma visão geral do projeto para todos os envolvidos| Nicácio Arruda e Sabryna Sousa
+Plano de Iteração |Planejamento das atividades divididas em iterações| Sabryna Sousa
+Especificação de Casos de Uso |Uma descrição completa das funcionalidades a serem implementadas| Pedro Sales
+Diagrama de Casos de Uso |Conjunto de casos de uso| Pedro Sales
+Regras de Negócio |São declarações que ditam como um domínio ou negócio pode operar| Ruan Nawe
+Especificação Suplementar |Especifica requisitos do sistema| Nicáco Arruda
+Glossário |É uma lista de termos relevantes para o projeto e suas definições| Ruan Nawe
 
 ## 3. Casos de Uso
 
