@@ -10,15 +10,15 @@ Data | Versão | Descrição | Autor |
 
 
 ###Sumário
-[1. Introdução](#1-introdução-1)
+[1. Introdução](#1-introdução)
 
->[1.1. Propósito](#1.1-propósito-1)
+>[1.1. Propósito](#1.1.-propósito)
 
->[1.2. Escopo](#1.2-escopo-1)
+>[1.2. Escopo](#1.2-escopo)
 
-[2. Posicionamento](#2-posicionamento-1)
+[2. Posicionamento](#2-posicionamento)
 
->[2.1 Oportunidade de Negócios](#2.1-oportunidade-de-negócios-1)
+>[2.1 Oportunidade de Negócios](#2.1-oportunidade-de-negócios)
 
 >[2.2 Instrução do Problema](#2.2-instrução-do-problema-1)
 
