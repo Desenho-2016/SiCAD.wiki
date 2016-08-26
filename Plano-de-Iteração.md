@@ -19,7 +19,10 @@ Início| Término | Atividade | Responsável |
 16/08 | 16/08 | Reunião para definir escopo | Todos
 19/08 | 28/08 | Elaborar Documento de Visão | Nicácio Arruda
 23/08 | 28/08 | Especificar Casos de Uso | Pedro Sales
+24/08 | 28/08 | Definir regras de negócio | Ruan Nawe
 24/08 | 28/08 | Elaborar Plano de Iteração | Sabryna Sousa
+26/08 | 28/08 | Elaborar Especificação suplementar | Nicácio Arruda
+
 
 #### 2.1.2 Artefatos Produzidos
 
