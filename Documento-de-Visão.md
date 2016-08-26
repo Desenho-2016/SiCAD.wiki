@@ -14,37 +14,37 @@ Data | Versão | Descrição | Autor |
 
 >[1.1 Propósito](#11-propósito)
 
->[1.2 Escopo](#1.2-escopo)
+>[1.2 Escopo](#12-escopo)
 
 [2. Posicionamento](#2-posicionamento)
 
->[2.1 Oportunidade de Negócios](#2.1-oportunidade-de-negócios)
+>[2.1 Oportunidade de Negócios](#21-oportunidade-de-negócios)
 
->[2.2 Instrução do Problema](#2.2-instrução-do-problema-1)
+>[2.2 Instrução do Problema](#22-instrução-do-problema)
 
->[2.3 Instrução de Posição do Produto](#2.3-instrução-de-proposição-do-produto-1) 
+>[2.3 Instrução de Posição do Produto](#23-instrução-de-proposição-do-produto-1) 
 
 [3. Descrições da Parte Envolvida e do Usuário](#3-descrições-da-parte-envolvida-e-do-usuário)
 
->[3.1 Resumo do Usuário](#3.1-resumo-do-usuário)
+>[3.1 Resumo do Usuário](#31-resumo-do-usuário)
 
->[3.2 Resumo da Parte Envolvida](#3.2-resumo-da-parte-envolvida)
+>[3.2 Resumo da Parte Envolvida](#32-resumo-da-parte-envolvida)
 
->[3.3 Ambiente do Usuário](#3.3-ambiente-do-usuário)
+>[3.3 Ambiente do Usuário](#33-ambiente-do-usuário)
 
->[3.4 Perfis dos Envolvidos](#3.4-perfis-dos-envolvidas)
+>[3.4 Perfis dos Envolvidos](#34-perfis-dos-envolvidas)
 
->>[3.4.1 Equipe de Planejamento, Controle e Execução do projeto](#3.4.1-equipe-de-planejamento,-controle-e-execução)
+>>[3.4.1 Equipe de Planejamento, Controle e Execução do projeto](#341-equipe-de-planejamento,-controle-e-execução)
 
->[3.5 Perfis dos Usuários](#3.5-perfis-dos-usuários)
+>[3.5 Perfis dos Usuários](#35-perfis-dos-usuários)
 
->[3.6 Principais Necessidades da Parte do Usuário](#3.6-principais-necessidades-da-parte-do-usuário)
+>[3.6 Principais Necessidades da Parte do Usuário](#36-principais-necessidades-da-parte-do-usuário)
 
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
 
->[4.1 Perspectiva do Produto](#4.1-perspectiva-do-produto)
+>[4.1 Perspectiva do Produto](#41-perspectiva-do-produto)
 
->[4.2 Resumo das Capacidades](#4.2-resumo-das-capacidades)
+>[4.2 Resumo das Capacidades](#42-resumo-das-capacidades)
 
 [5. Recursos do Produto](#5-recursos-do-produto)
 
