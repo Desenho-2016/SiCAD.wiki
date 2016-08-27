@@ -6,6 +6,7 @@ Data | Versão | Descrição | Autor |
 19/08|1.0|Principais tópicos do documento|Nicácio Arruda
 23/08|1.1|Complementação de tópicos e acréscimo de tabelas|Nicácio Arruda
 26/08|1.2|Complementação de tópicos, correção de textos e correção do sumário|Nicácio Arruda
+26/08|1.3|Finalização do documento|Nicácio Arruda
 ----
 
 
@@ -43,8 +44,6 @@ Data | Versão | Descrição | Autor |
 [4. Visão Geral do Produto](#4-visão-geral-do-produto)
 
 >[4.1 Perspectiva do Produto](#41-perspectiva-do-produto)
-
->[4.2 Resumo das Capacidades](#42-resumo-das-capacidades)
 
 [5. Recursos do Produto](#5-recursos-do-produto)
 
@@ -156,12 +155,18 @@ Sistema será usado em qualquer dispositivo que possua conexão com a internet, 
 
 ###4. Visão Geral do Produto 
 ####4.1 Perspectiva do Produto
-####4.2 Resumo das Capacidades
+O produto consiste num web-site que visa auxiliar estudantes a compartilharem informações a respeito das matérias que cursam. A princípio, as informações prestadas ditam apenas sobre o desempenho nas disciplinas ministradas, e com essas informações o web-site fornecerá diversas ferramentas de comparação dos resultados obtidos.
+
+
 
 ###5. Recursos do Produto 
-O sistema irá possuir ferramentas de gestão e planejamento de horas que se basearão nas disciplinas e atividades que o aluno pretende realizar. 
+
+O sistema possuirá funcionalidades de login e criação de perfil de usuários e de administradores.
+
 O sistema possuirá ferramentas de monitoramento de desempenho que se basearão nas notas que o aluno obtiver nas disciplinas, e a visualização destes resultados será efetuada através de tabelas e gráficos de desempenho. 
 
+Os gráficos de desempenho farão a comparação dos resultados obtidos por todos os alunos que compartilharem essas informações, e esses gráficos serão separados por semestre. 
+ 
 
 ###6. Restrições e Requisitos não funcionais 
 Estes requisitos encontram-se no [Documento de Especificações Suplementares](https://github.com/Desenho-2016/Desenho/wiki/Especifica%C3%A7%C3%B5es-Suplementares)
