@@ -1,4 +1,10 @@
-1. Introdução
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-------|
+|26/08/2016|0.1|Documento das regras de negócio|Ruan N. Herculano Pereira|
+----
+
+
+###1. Introdução
 
 As regras de negócio aqui apresentadas, expressam a necessidade na aplicação, modelando o comportamento do software em função das requisições do usuário. Este Documento tem como objetivo especificar as regras de negócio do sistema SiCAD, a fim de fornecer uma base para o desenvolvimento do mesmo. 
 
