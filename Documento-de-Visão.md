@@ -145,7 +145,11 @@ Sistema será usado em qualquer dispositivo que possua conexão com a internet, 
 ######_Tabela 6: Perfil dos Usuários._
 
 ####3.6 Principais Necessidades da Parte do Usuário
-
+| Necessidade        | Prioridade | Solução atual                     | Solução proposta                                 |
+|--------------------|------------|-----------------------------------|--------------------------------------------------|
+| Compartilhar notas | Alta       | Outras formas de compartilhamento | Web-Site que permite o compartilhamento de notas |
+|                    |            |                                   |                                                  |
+|                    |            |                                   |                                                  |
 ######_Tabela 7: Principais necessidades da parte do usuário._
 
 ####3.7 Alternativas e Concorrência
