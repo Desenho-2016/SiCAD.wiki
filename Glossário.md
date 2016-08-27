@@ -32,6 +32,10 @@ Definições
 
 > Concepção
 
+### [D](Glossary%3A-%5BD%5D)
+> Devise
+
+
 ### [E](Glossary%3A-%5BE%5D)
 > Elaboração (Fase)
 
