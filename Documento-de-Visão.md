@@ -145,11 +145,11 @@ Sistema será usado em qualquer dispositivo que possua conexão com a internet, 
 ######_Tabela 6: Perfil dos Usuários._
 
 ####3.6 Principais Necessidades da Parte do Usuário
-| Necessidade        | Prioridade | Solução atual                     | Solução proposta                                 |
-|--------------------|------------|-----------------------------------|--------------------------------------------------|
-| Compartilhar notas | Alta       | Outras formas de compartilhamento | Web-Site que permite o compartilhamento de notas |
-|                    |            |                                   |                                                  |
-|                    |            |                                   |                                                  |
+| Necessidade                                                  | Prioridade | Solução atual                                         | Solução proposta                                                                                                   |
+|--------------------------------------------------------------|------------|-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| Compartilhar notas                                           | Alta       | Outras formas de compartilhamento                     | Web-Site que permite o compartilhamento de notas                                                                   |
+| Visualizar desempenho geral dos alunos numa disciplina       | Alta       | Perguntar aos alunos que já cursaram a disciplina     | Web-Site que permite a inclusão de notas e disponibiliza a visualização de gráficos de desempenho                  |
+| Comparar  desempenho obtido com a média de desempemnho geral | Média      | Perguntar aos alunos e colegas e realizar a comparção | Web-Site que possui ferramenta específica de comparação, e apresenta os resultados em forma de gráficos intuitivos |
 ######_Tabela 7: Principais necessidades da parte do usuário._
 
 ####3.7 Alternativas e Concorrência
