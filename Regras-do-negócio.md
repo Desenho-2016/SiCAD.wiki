@@ -1,7 +1,5 @@
 1. Introdução
 
-Regras de negócio representam necessecidades da aplicação, modelam a a reação do software das ações que ocorrem no mundo real. Este documento especifica as regras de negócio do SmartStock, deste modo a equipe terá subsídio para realizar o desenvolvimento do software.
-
 As regras de negócio aqui apresentadas, expressam a necessidade na aplicação, modelando o comportamento do software em função das requisições do usuário. Este Documento tem como objetivo especificar as regras de negócio do sistema SiCAD, a fim de fornecer uma base para o desenvolvimento do mesmo. 
 
 2. Regras de Negócio
@@ -15,11 +13,10 @@ Descrição: Para o usuário ter acesso ao sistema, bem como ter acesso a todas 
 2.1.2. Restrições de funcionalidades
 
 Descrição: Apenas o administrador do sistema, terá permissões de visualizar os dados dos usuários do sistema em sua especificidade. Todos os dados fornecidos ao sistema são para demonstração de dados num domínio geral.
-tem.
 
 2.1.3. Desconexão programada
 
-Descrição: Após o 10 minutos logado e sem atividade no sistema, o usuário será automáticamente deslogado.
+Descrição: Após o 10 minutos logado e sem atividade no sistema, o usuário será automaticamente deslogado.
 
 2.2. disciplinas
 
