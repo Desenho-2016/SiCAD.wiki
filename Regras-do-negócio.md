@@ -24,7 +24,7 @@ Descrição: Após o 10 minutos logado e sem atividade no sistema, o usuário se
 
 Descrição: Os usuários não poderão cadastrar disciplinas, apenas vão poder vincular seus dados a mesma.
 
-2.2.2. Validação da quantidade de vezes que cusou a disciplina
+2.2.2. Validação da quantidade de vezes que cursou a disciplina
 
 Descrição: O usuário vai ser obrigado a informar a quantidade de vezes que cursou a disciplina.
 
@@ -42,7 +42,7 @@ Descrição: O sistema só aceitará as menções (sr, ii, mi, mm, ms, ss)(posso
 
 2.2.6. Termos de uso.
 
-Descrição: Ao logar no sistema pela primeira vez, o usuário vai ter que aceitar os termos de uso, caso contrário será redirecionado a tela de login. Ao concordar com os termos de licença, o usuário concorda em fornecer dados fidedígnos ao sistema, bem como, não responsabiliza os conceptores do sistema por quaisquer tipos de informações fornecidas que possam lezar seus utilizadores.    
+Descrição: Ao logar no sistema pela primeira vez, o usuário vai ter que aceitar os termos de uso, caso contrário será redirecionado a tela de login. Ao concordar com os termos de licença, o usuário concorda em fornecer dados fidedignos ao sistema, bem como, não responsabiliza os produtores do sistema por quaisquer tipos de informações fornecidas que possam lesar seus utilizadores.    
 
 
 2.3. Manter Usuário
@@ -57,21 +57,21 @@ Descrição: O usuário poderá cadastrar e editar nomes com até 50 caracteres.
 
 2.3.3. O cadastramento da senha
 
-Descrição: A senha poderá ter de 8 a 16 dígitos, alfanúmericos obrigatórios em qualquer registro.
+Descrição: A senha poderá ter de 8 a 16 dígitos, alfanuméricos obrigatórios em qualquer registro.
 
 2.3.4. O cadastramento do email
 
-Descrição: para cadastrar um email válido, o usuário irá ter que informar um `@` no conjunto de caracteres informados. (podemos validar esse email tbm de outra forma)
+Descrição: para cadastrar um email válido, o usuário irá ter que informar um `@` no conjunto de caracteres informados. (podemos validar esse email também de outra forma)
 
 2.3.5. Restrição do cadastro do usuário
 
-Descrição: Não havera nenhuma espécie de restrição para se cadastrar no sistema, dês de que o mesmo cumpra com os parâmetros cadastrais citados na seção '2.3.1. Cadastro do usuário'.
+Descrição: Não haverá nenhuma espécie de restrição para se cadastrar no sistema, dês de que o mesmo cumpra com os parâmetros cadastrais citados na seção '2.3.1. Cadastro do usuário'.
 
-2.3.6. Restrição da alterção do usuário
+2.3.6. Restrição da alteração do usuário
 
 Descrição: O usuário poderá alterar seus dados cadastrais, dês que que cumpra os parâmetros de cadastramento.
 
 
 2.3.7. Restrição da exclusão do usuário
 
-Descrição: O usuário não poderá ser excluido do sistema (podemos mudar depois e analisar o impacto disso na implementação).
+Descrição: O usuário não poderá ser excluído do sistema (podemos mudar depois e analisar o impacto disso na implementação).
