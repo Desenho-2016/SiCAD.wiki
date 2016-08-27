@@ -4,7 +4,7 @@ Objetivo
 
 O Glossário tem o papel de descrever todos os termos utilizados no dia a dia dos alunos da Universidade de Brasília, que por sua especifidade na linguagem, necessita de uma explicação detalhada, tais como as menções atribuidas aos alunos e o índice de rendimento acadêmico.
 
-Escopo do Projeto
+Finalidade do Projeto
  
 Este Glossário está sendo aplicado ao projeto SiCAD, desenvolvido por alunos graduandos em Engenharia de Software pela Universidade de Brasília campus Gma (FGA), que tem como principal objetivo obter a disciplina de Desenho de Software em suas grades curriculares.
 
