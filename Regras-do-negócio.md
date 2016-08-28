@@ -1,8 +1,3 @@
-
-## Regra de Negócio 01: Caractere especial de Exibição
-
-O campo senha, ao ser digitado qualquer informação, não deve aparecer o que foi digitado, mas sim “*” no lugar dos caracteres informados.
-
 ### Sumário de Regras de Negócio
 > Regra de Negócio 01: Caractere especial de exibição
 
