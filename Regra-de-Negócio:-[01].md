@@ -3,6 +3,6 @@
 | Campo | Formato | Exceção no Formato | Espaço  Reservado |
 |-------|---------|------------|-------------------|
 | Nome | Livre | Números e Caracteres Especiais | 50 Caracteres |
-| E-mail | xxxx@xxx.xxx(.br) | - | 150 Caracteres |
+| E-mail | xxxx@xxx.xxx... | - | 150 Caracteres |
 | Senha | Livre | - | 12 Caracteres |
 | Confirmação de Senha | Livre | - | 11 Caracteres |
