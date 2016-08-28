@@ -3,9 +3,9 @@
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado | Alterável |
 |-------|---------|------------|----------------|--------------|
-| Nome da disciplina | string | Números e Caracteres Especiais | 50 Caracteres | sim |
-| Professor da disciplina | string | Números e Caracteres Especiais | 50 Caracteres | sim |
-| Quantidade de créditos | integer | apenas números | - | Sim |
+| Nome da disciplina | texto | Números e Caracteres Especiais | 50 Caracteres | sim |
+| Professor da disciplina | texto | Números e Caracteres Especiais | 50 Caracteres | sim |
+| Quantidade de créditos | inteiro | apenas números | - | Sim |
 | Horários | dateTime: AAAA:MM:DD:HH:MM  | apenas números | - | Sim |
 
 
