@@ -22,9 +22,9 @@ Definições
 
 ## Glossário de Projeto
 
-### [A](Gloss%C3%A1rio:-%5BA%5D)
+### [A](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BA%5D)
 
-### [B](Gloss%C3%A1rio:-%5BB%5D)
+### [B](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BB%5D)
 
 ### [C](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BC%5D)
 
