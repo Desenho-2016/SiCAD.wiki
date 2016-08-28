@@ -6,6 +6,10 @@
 | E-mail | xxxx@xxx.xxx... | - | 150 Caracteres |
 | Senha | Livre | - | 12 Caracteres |
 | Confirmação de Senha | Livre | - | 11 Caracteres |
+| Carga horária dedicada a disciplina | XX | Caracteres Especiais e Letras | 2 números |
+| Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
+| Período que cursou a disciplina | XX/XXXX | Caracteres Especiais e Letras | 6 números |
+
 
 ### Sumário de Regras de Negócio
 
