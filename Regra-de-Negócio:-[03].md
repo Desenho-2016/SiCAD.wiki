@@ -1,4 +1,4 @@
-## RN03: Campos no qual o administrador pode criar, ler, atualizar e excluir
+## RN03: Campos no qual apenas o administrador pode criar, ler, atualizar e excluir
 ### Criação de disciplinas
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado | Alterável |
