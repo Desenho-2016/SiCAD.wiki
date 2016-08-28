@@ -1,5 +1,5 @@
 ### Sumário de Regras de Negócio
-> Regra de Negócio 01: Caractere especial de exibição
+> Regra de Negócio 01: [Caractere especial de exibição](Business-Rule%3A-%5B01%5D)
 
 > Regra de Negócio 02: [O usuário não pode alterar seu nome de usuário](Business-Rule%3A-%5B02%5D)
 
