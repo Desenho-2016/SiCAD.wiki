@@ -26,6 +26,8 @@ Definições
 
 ### [B](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BB%5D)
 
+>BD
+
 ### [C](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BC%5D)
 
 >C1
