@@ -26,21 +26,21 @@ Definições
 > FGA
 
 ### [I](Glossário%3A-%5BI%5D)
-> II
+> Menção II
 
 > IRA
 
 ### [M](Glossário%3A-%5BM%5D)
-> MI
+> Menção MI
 
-> MM
+> Menção MM
 
-> MS
+> Menção MS
 
 ### [S](Glossário%3A-%5BS%5D)
-> SS
+> Menção SS
 
-> SR
+> Menção SR
 
 ### [U](Glossário%3A-%5BU%5D)
 > UnB
