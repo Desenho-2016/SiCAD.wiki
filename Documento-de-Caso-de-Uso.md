@@ -12,11 +12,19 @@ Este documento visa expor as funcionalidades previstas no sistema SiCAD, de form
 ## Especificação de Casos de Uso
 
 > UC-01: [Efetuar Login](UC-01)
+
 > UC-02: [Cadastrar Usuário](UC-02)
+
 > UC-03: [Manter Disciplina](UC-03)
+
 > UC-04: [Projetar Comparativo de Notas](UC-04)
+
 > UC-05: [Cadastrar Notas](UC-05)
+
 > UC-06: [Atualizar Quadro de Notas](UC-06)
+
 > UC-07: [Comentar Disciplina](UC-07)
+
 > UC-08: [Excluir Usuário](UC-08)
+
 > UC-09: [Projetar Gráfico de Histórico de Disciplina](UC-09)
