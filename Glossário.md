@@ -20,12 +20,10 @@ Definições
 
 # Definições
 
-## Definições do Contexto de Projeto
+## Glossário de Projeto
 
 ### [A](Glossário%3A-%5BA%5D)
 > Artefato
-
-> Active Record 
 
 ### [C](Glossário%3A-%5BC%5D)
 > Caso de Uso
@@ -66,7 +64,11 @@ Definições
 > Usuário
 
 
-## Definições do Contexto de Programação
+## Glossário de Programação
+
+### [A](Glossário%3A-%5BA%5D)
+
+> Active Record 
 
 ### [B](Glossário%3A-%5BB%5D)
 > Banco de Dados ou Base de dados
