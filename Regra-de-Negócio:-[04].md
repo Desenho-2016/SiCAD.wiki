@@ -1,4 +1,4 @@
-## RN12: Exclusão de um usuário
+## Regra de Negócio 04: Exclusão de um usuário
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatório |
 |-------|---------|------------|----------------|--------------|
