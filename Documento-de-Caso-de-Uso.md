@@ -11,3 +11,4 @@ Este documento visa expor as funcionalidades previstas no sistema SiCAD, de form
 
 ## Especificação de Casos de Uso
 
+> UC-01 [Efetuar Login](UC-01)
