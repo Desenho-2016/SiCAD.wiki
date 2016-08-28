@@ -48,6 +48,8 @@ A equipe de desenvolvimento do projeto SiCAD projetou uma solução utilizando a
 
 ### Interface
 
+####O prenchimento dos campos nas telas de cadastro devem ser validados pelo sistema antes do envio definitivo das informações
+
 ### Restrições de Prazo
 O projeto SiCAD deve ser implementado durante a disciplina de Desenho de Software, por esse motivo, esse projeto tem um prazo definido para entrega no dia 21/11/2016.
 
