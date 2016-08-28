@@ -6,7 +6,7 @@
 | Nome da disciplina | texto | Números e Caracteres Especiais | 50 Caracteres | sim |
 | Professor da disciplina | texto | Números e Caracteres Especiais | 50 Caracteres | sim |
 | Quantidade de créditos | inteiro | apenas números | - | Sim |
-| Horários | dateTime: AAAA:MM:DD:HH:MM  | apenas números | - | Sim |
+| Horários | data: AAAA:MM:DD:HH:MM  | apenas números | - | Sim |
 
 
 ### Sumário de Regras de Negócio
