@@ -22,6 +22,7 @@ Definições
 
 ## Glossário de Projeto
 
+
 ### [F](Glossário%3A-%5BF%5D)
 > FGA
 
