@@ -23,7 +23,9 @@ Definições
 ## Glossário de Projeto
 
 ### [A](Gloss%C3%A1rio:-%5BA%5D)
+
 ### [B](Gloss%C3%A1rio:-%5BB%5D)
+
 ### [C](Gloss%C3%A1rio:-%5BC%5D)
 
 >C1
