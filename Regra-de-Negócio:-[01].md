@@ -9,7 +9,7 @@
 
 ### Sumário de Regras de Negócio
 
-> 01: [Campos que podem ser alterados pelo usuário](Regra-de-Negócio%3A-%5B01%5D)
+> 01: Campos que podem ser alterados pelo usuário
 
 > 02: [Campos a serem preenchidos pelo usuário durante o cadastro](Regra-de-Negócio%3A-%5B02%5D)
 
