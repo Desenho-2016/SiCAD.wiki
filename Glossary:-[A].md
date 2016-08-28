@@ -9,7 +9,7 @@
 ***
 
 ### Active Record
-![AUP](http://www.ambysoft.com/artwork/logoAgileUP.gif)
+![AUP](https://achievement-images.teamtreehouse.com/badges_activerecord_Stage1.png)
 
 > **Descrição**: É um framework que implementa o acesso ao banco de dados de forma transparente ao usuário, funcionando como um Wrapper para seu modelo. Utilizando o conceito de Conventions over Configuration, o ActiveRecord adiciona aos seus modelos as funções necessárias para acessar o banco.
 
