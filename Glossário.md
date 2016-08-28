@@ -24,7 +24,9 @@ Definições
 
 ### [F](Glossário%3A-%5BF%5D)
 > FGA
+
 > FAC
+
 > FSO
 
 ### [I](Glossário%3A-%5BI%5D)
@@ -50,10 +52,15 @@ Definições
 >MES
 
 >MPS
+
 ### [S](Glossário%3A-%5BS%5D)
 > Menção SS
 
 > Menção SR
+
+> SD1
+
+> SBD
 
 ### [U](Glossário%3A-%5BU%5D)
 > UnB
