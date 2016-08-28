@@ -1,5 +1,7 @@
 ## RN05: Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina
 
+| Campo | Formato | Exceção no Formato | Espaço  Reservado |
+|-------|---------|------------|-------------------|
 | Carga horária dedicada a disciplina | XX | Caracteres Especiais e Letras | 2 números |
 | Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
 | Período que cursou a disciplina | XX/XXXX | Caracteres Especiais e Letras | 6 números |
