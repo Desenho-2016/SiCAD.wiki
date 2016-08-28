@@ -47,9 +47,6 @@ Definições
 ### [I](Glossário%3A-%5BI%5D)
 > Implementação (Fase)
 
-### [K](Glossário%3A-%5BK%5D)
-> Know How
-
 ### [P](Glossário%3A-%5BP%5D)
 > Plano de Iteração
 
@@ -60,9 +57,6 @@ Definições
 
 ### [U](Glossário%3A-%5BU%5D)
 > UnB
-
-> Usuário
-
 
 ## Glossário de Programação
 
@@ -83,12 +77,8 @@ Definições
 ### [F](Glossário%3A-%5BF%5D)
 > Framework
 
-
 ### [H](Glossário%3A-%5BH%5D)
 > HTML
-
-### [I](Glossário%3A-%5BI%5D)
-> Inputs
 
 ### [J](Glossário%3A-%5BJ%5D)
 > JavaScript
