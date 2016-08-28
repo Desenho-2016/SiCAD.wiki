@@ -14,4 +14,4 @@
 
 > 04: Exclusão de um usuário
 
-< 04: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
+> 05: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
