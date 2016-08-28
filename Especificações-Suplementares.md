@@ -3,6 +3,7 @@ Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 26/08|1.0|Principais tópicos do documento|Nicácio Arruda
 28/08|1.1|Acréscimo de tópicos           |Nicácio Arruda
+29/09|1.2|Alterações na estrutura do documento|Nicácio Arruda
 ----
 
 ### 1. Introdução
