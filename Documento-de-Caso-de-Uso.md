@@ -2,6 +2,7 @@
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 26/08|0.1|Versão Inicial| Pedro Sales |
+28/08|0.8|Exposição de Diagrama e Especificação dos Casos de Uso| Pedro Sales|
 
 ## Introdução 
 
