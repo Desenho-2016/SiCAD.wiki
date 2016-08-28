@@ -14,12 +14,12 @@
 
 > **Referência**: http://www.unb.br/administracao/diretorias/dds/index2.php
 
-Em que:
-DTb = número de disciplinas obrigatórias trancadas
-DTp = número de disciplinas optativas trancadas
-DC = número de disciplinas matriculadas (incluindo as trancadas)
-Pi = peso da menção (SS=5, MS=4, MM=3, MI=2, II=1, SR=0)
-Pei = período em que uma dada disciplina foi cursada, obedecendo à seguinte limitação: min { 6, período }
-CRi = número de créditos de uma dada disciplina
+>Em que:
+>DTb = número de disciplinas obrigatórias trancadas
+>DTp = número de disciplinas optativas trancadas
+>DC = número de disciplinas matriculadas (incluindo as trancadas)
+>Pi = peso da menção (SS=5, MS=4, MM=3, MI=2, II=1, SR=0)
+>Pei = período em que uma dada disciplina foi cursada, obedecendo à seguinte limitação: min { 6, período }
+>CRi = número de créditos de uma dada disciplina
 
 ***
