@@ -26,7 +26,7 @@ Definições
 
 ### [B](Gloss%C3%A1rio:-%5BB%5D)
 
-### [C](Gloss%C3%A1rio:-%5BC%5D)
+### [C](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BC%5D)
 
 >C1
 
