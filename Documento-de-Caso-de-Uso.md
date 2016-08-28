@@ -9,6 +9,8 @@ Este documento visa expor as funcionalidades previstas no sistema SiCAD, de form
 
 ## Diagrama de Caso de Uso 
 
+![](https://github.com/Desenho-2016/Desenho/wik/img/UseCase Diagram 0.9.png)
+
 ## Especificação de Casos de Uso
 
 > UC-01: [Efetuar Login](UC-01)
