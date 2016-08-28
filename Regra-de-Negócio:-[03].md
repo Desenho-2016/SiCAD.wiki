@@ -1,0 +1,20 @@
+## RN03: Campos no qual o administrador pode criar, ler, atualizar e excluir
+### Criação de disciplinas
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Alterável |
+|-------|---------|------------|----------------|--------------|
+| Nome da disciplina | string | Números e Caracteres Especiais | 50 Caracteres | sim |
+| Professor da disciplina | string | Números e Caracteres Especiais | 50 Caracteres | sim |
+| Quantidade de créditos | integer | apenas números | - | Sim |
+| Horários | dateTime: AAAA:MM:DD:HH:MM  | apenas números | - | Sim |
+
+
+### Sumário de Regras de Negócio
+
+> 01: [Campos que podem ser alterados pelo usuário](Regra-de-Negócio%3A-%5B01%5D)
+
+> 02: [Campos a serem preenchidos pelo usuário durante o cadastro](Regra-de-Negócio%3A-%5B02%5D)
+
+> 03: [Campos no qual o administrador pode criar, ler, atualizar e excluir](Regra-de-Negócio%3A-%5B03%5D)
+
+> 04: [Exclusão de um usuário](Regra-de-Negócio%3A-%5B04%5D)
