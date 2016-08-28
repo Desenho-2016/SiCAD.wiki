@@ -24,11 +24,19 @@ Definições
 
 ### [F](Glossário%3A-%5BF%5D)
 > FGA
+> FAC
+> FSO
 
 ### [I](Glossário%3A-%5BI%5D)
 > Menção II
 
 > IRA
+
+>IAL
+
+>IA
+
+>IHC
 
 ### [M](Glossário%3A-%5BM%5D)
 > Menção MI
@@ -37,6 +45,11 @@ Definições
 
 > Menção MS
 
+> MDS
+
+>MES
+
+>MPS
 ### [S](Glossário%3A-%5BS%5D)
 > Menção SS
 
