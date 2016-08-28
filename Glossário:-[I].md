@@ -15,7 +15,7 @@
 > **Referência**: http://www.unb.br/administracao/diretorias/dds/index2.php
 
 >Em que:
-![](https://drive.google.com/file/d/0B4bvp2kJdiEeVGw4WUVxSERhQkE/view)
+![IRA](https://drive.google.com/file/d/0B4bvp2kJdiEeVGw4WUVxSERhQkE/view)
 
 >DTb = número de disciplinas obrigatórias trancadas
 >DTp = número de disciplinas optativas trancadas
