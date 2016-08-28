@@ -30,11 +30,11 @@ Definições
 
 ### [C](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BC%5D)
 
->C1
+>C 1
 
->C2
+>C 2
 
->C3
+>C 3
 
 >CB
 
@@ -62,7 +62,7 @@ Definições
 
 > FSO
 
-[G](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BG%5D)
+### [G](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BG%5D)
 
 >GEPEQ
 
@@ -124,15 +124,15 @@ Definições
 
 >TECPROG
 
->TCC1
+>TCC 1
 
->TCC2
+>TCC 2
 
 
 ### [U](Glossário%3A-%5BU%5D)
 
 > UnB
 
-[V](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BV%5D)
+### [V](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio:-%5BV%5D)
 
 >VERIVAL
