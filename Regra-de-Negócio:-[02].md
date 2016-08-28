@@ -11,7 +11,7 @@
 
 > 01: [Campos que podem ser alterados pelo usuário](Regra-de-Negócio%3A-%5B01%5D)
 
-> 02: Campos a serem preenchidos pelo usuário durante o cadastro
+> 02: Campos no qual o administrador pode criar, ler, atualizar e excluir
 
 > 03: [Campos no qual o administrador tem visibilidade e pode alterar](Regra-de-Negócio%3A-%5B03%5D)
 
