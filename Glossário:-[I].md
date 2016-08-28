@@ -25,4 +25,6 @@
 >Pei = período em que uma dada disciplina foi cursada, obedecendo à seguinte limitação: min { 6, período }
 >CRi = número de créditos de uma dada disciplina
 
+> **Referência**: http://www.unb.br/administracao/decanatos/deg/downloads/index/guia_calouro_2_2014.pdf
+
 ***
