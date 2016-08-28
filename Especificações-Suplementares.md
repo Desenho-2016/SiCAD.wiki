@@ -61,4 +61,4 @@ O software desenvolvido possuirá licença GNU GPL 3.0, portanto é enquadrado c
 ### Padrão
 * O sistema deve apresentar a arquitetura em camadas, além disso deve utilizar o paradigma orientado a objetos.
 * O sistema deve alta coesão nas classes
-* O sistema deve possuir baixo acoṕlamento
+* O sistema deve possuir baixo acoplamento
