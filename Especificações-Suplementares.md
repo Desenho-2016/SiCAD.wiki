@@ -10,7 +10,7 @@ Este documento tem a finalidade de documentar todos os requisitos do SICAD que n
 ### Funcionalidade
 
 
-### Segurança
+#### Segurança
 * Todos os cenários de utilização requerem autenticação do usuário.
 
 ### Usabilidade
