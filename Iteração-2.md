@@ -19,7 +19,7 @@ Início| Término | Atividade | Responsável |
 29/09 | 31/09   | Elaboração do Contrato de Operação | Ruan Nawe
 29/09 | 31/09   | Construção do Diagrama de Classes | Sabryna Sousa
 29/09 | 31/09   | Construção do Diagrama de Sequências | Pedro Sales
-29/09 | 31/09   | Implementação do Casos de Uso priorizado | Todos
+29/09 | 31/09   | Implementação do Caso de Uso priorizado | Todos
 31/09 | 01/09   | Revisão dos artefatos | Todos
 
 
@@ -35,10 +35,10 @@ Diagrama de Casos de Uso |Conjunto de casos de uso| Pedro Sales
 Regras de Negócio |São declarações que ditam como um domínio ou negócio pode operar| Ruan Nawe
 Especificação Suplementar |Especifica requisitos do sistema| Nicáco Arruda
 Glossário |É uma lista de termos relevantes para o projeto e suas definições| Ruan Nawe
-Modelo de Domínio||Nicácio Arruda
-Contrato de Operação||Ruan Nawe
-Diagrama de Classes||Sabryna
-Diagrama de Sequência||Pedro Sales
+Modelo de Domínio|Representação visual de classes conceituais|Nicácio Arruda
+Contrato de Operação|Descrição detalhada das operações do sistema|Ruan Nawe
+Diagrama de Classes|Representação das classes|Sabryna
+Diagrama de Sequência|Representa a sequência de mensagens trocadas entre os objetos do sistema|Pedro Sales
 
 ## 3. Casos de Uso
 
