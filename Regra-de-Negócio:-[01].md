@@ -4,12 +4,12 @@
 |-------|---------|------------|-------------------|
 | Nome | Livre | Números e Caracteres Especiais | 50 Caracteres |
 | E-mail | xxxx@xxx.xxx... | - | 150 Caracteres |
-| Senha | Livre | - | 12 Caracteres |
-| Confirmação de Senha | Livre | - | 11 Caracteres |
+| Senha¹ | Livre | - | 12 Caracteres |
 | Carga horária dedicada a disciplina | XX | Caracteres Especiais e Letras | 2 números |
 | Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
 | Período que cursou a disciplina | XX/XXXX | Caracteres Especiais e Letras | 6 números |
 
+1: O usuário além da senha terá que informar o campo de confirmação de senha. para que o mesmo possa ter certeza que digitou corretamente a senha desejada.
 
 ### Sumário de Regras de Negócio
 
