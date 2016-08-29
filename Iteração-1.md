@@ -22,6 +22,7 @@ Início| Término | Atividade | Responsável |
 24/08 | 28/08 | Definir Regras de Negócio | Ruan Nawe
 24/08 | 28/08 | Elaborar Plano de Iteração | Sabryna Sousa
 26/08 | 28/08 | Elaborar Especificação Suplementar | Nicácio Arruda
+26/08 | 28/08 | Implementar Casos de Uso priorizados | Todos
 
 #### 2.2 Artefatos Produzidos
 
