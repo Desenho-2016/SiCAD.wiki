@@ -1,8 +1,6 @@
 ## Regra de Negócio 04: Desativar conta
 
-| Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatório |
-|-------|---------|------------|----------------|--------------|
-| Excluir | Botão | - | - | Sim |
+#### Para desativar sua conta, é necessário que o usuário clique no botão de deletar conta, e depois confirme a operação.
 
 ### Sumário de Regras de Negócio
 
