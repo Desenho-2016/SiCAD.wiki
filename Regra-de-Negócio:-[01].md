@@ -22,3 +22,5 @@
 > 04: [Desativar conta](Regra-de-Negócio%3A-%5B04%5D)
 
 > 05: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
+
+> 06: [Caractere especial para exibição](Regra-de-Negócio%3A-%5B06%5D)
