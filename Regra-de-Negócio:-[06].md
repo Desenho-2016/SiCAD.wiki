@@ -1,4 +1,4 @@
-## RN05: Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina
+## RN06: O campo senha, quando o usuário digitar qualquer informação, não deve ser mostrado o que foi digitado, mas sim “*” no lugar dos caracteres informados.
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado |
 |-------|---------|------------|-------------------|
