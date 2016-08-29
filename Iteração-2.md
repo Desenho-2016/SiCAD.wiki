@@ -14,7 +14,13 @@ Este documento tem como objetivo descrever as tarefas a serem realizadas durante
 
 Início| Término | Atividade | Responsável |
 :----:|:-------:|:---------:|:-----------:|
-
+29/09 | 29/09   | Reunião para definir tarefas | Todos
+29/09 | 30/09   | Construção do Modelo de Domínio | Nicácio Arruda
+29/09 | 31/09   | Elaboração do Contrato de Operação | Ruan Nawe
+29/09 | 31/09   | Construção do Diagrama de Classes | Sabryna Sousa
+29/09 | 31/09   | Construção do Diagrama de Sequências | Pedro Sales
+29/09 | 31/09   | Implementação do Casos de Uso priorizado | Todos
+31/09 | 01/09   | Revisão dos artefatos | Todos
 
 
 #### 2.2 Artefatos Produzidos
@@ -29,10 +35,14 @@ Diagrama de Casos de Uso |Conjunto de casos de uso| Pedro Sales
 Regras de Negócio |São declarações que ditam como um domínio ou negócio pode operar| Ruan Nawe
 Especificação Suplementar |Especifica requisitos do sistema| Nicáco Arruda
 Glossário |É uma lista de termos relevantes para o projeto e suas definições| Ruan Nawe
+Modelo de Domínio||Nicácio Arruda
+Contrato de Operação||Ruan Nawe
+Diagrama de Classes||Sabryna
+Diagrama de Sequência||Pedro Sales
 
 ## 3. Casos de Uso
 
-Casos de uso a serem implementados:
+Caso de uso a ser implementado:
 
 * UC-03: Manter Disciplina
 
