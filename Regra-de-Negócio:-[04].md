@@ -1,4 +1,4 @@
-## Regra de Negócio 04: Exclusão de um usuário
+## Regra de Negócio 04: Desativar conta
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatório |
 |-------|---------|------------|----------------|--------------|
@@ -12,6 +12,6 @@
 
 > 03: [Campos no qual apenas o administrador pode criar, ler, atualizar e excluir](Regra-de-Negócio%3A-%5B03%5D)
 
-> 04: Exclusão de um usuário
+> 04: Desativar conta
 
 > 05: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
