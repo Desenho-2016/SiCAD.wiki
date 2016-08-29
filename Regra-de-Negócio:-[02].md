@@ -3,7 +3,7 @@
 | Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatoriedade |
 |-------|---------|------------|----------------|--------------|
 | Nome | Livre | Números e Caracteres Especiais | 50 Caracteres | Sim |
-| E-mail | xxxx@xxx.xxx(.br) | - | 150 Caracteres | Sim |
+| E-mail | xxxx@xxx.xxx... | - | 150 Caracteres | Sim |
 | Senha ¹ | Livre | - | 12 Caracteres | Sim |
 
 1: O usuário além da senha terá que informar o campo de confirmação de senha. para que o mesmo possa ter certeza que digitou corretamente a senha desejada.
