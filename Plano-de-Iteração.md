@@ -1,4 +1,4 @@
-## Planos de Iteração por Fases
+## Plano de Iteração por Fases
 
 ### Fase de Concepção
 
