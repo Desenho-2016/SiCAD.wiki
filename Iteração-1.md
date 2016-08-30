@@ -3,6 +3,7 @@ Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 24/08|0.1|Versão Inicial| Sabryna Sousa |
 26/08|0.2|Cronograma de atividades, artefatos produzidos e critérios de avaliação| Sabryna Sousa |
+28/08|0.3|Casos de Uso|Sabryna Sousa|
 
 ## 1. Introdução
 
@@ -18,9 +19,10 @@ Início| Término | Atividade | Responsável |
 16/08 | 16/08 | Reunião para definir escopo | Todos
 19/08 | 28/08 | Elaborar Documento de Visão | Nicácio Arruda
 23/08 | 28/08 | Especificar Casos de Uso | Pedro Sales
-24/08 | 28/08 | Definir regras de negócio | Ruan Nawe
+24/08 | 28/08 | Definir Regras de Negócio | Ruan Nawe
 24/08 | 28/08 | Elaborar Plano de Iteração | Sabryna Sousa
-26/08 | 28/08 | Elaborar Especificação suplementar | Nicácio Arruda
+26/08 | 28/08 | Elaborar Especificação Suplementar | Nicácio Arruda
+26/08 | 28/08 | Implementar Casos de Uso priorizados | Todos
 
 #### 2.2 Artefatos Produzidos
 
@@ -36,6 +38,11 @@ Especificação Suplementar |Especifica requisitos do sistema| Nicáco Arruda
 Glossário |É uma lista de termos relevantes para o projeto e suas definições| Ruan Nawe
 
 ## 3. Casos de Uso
+
+Casos de uso a serem implementados:
+
+* UC-01: Efetuar Login
+* UC-02: Cadastrar Usuário
 
 ## 4. Critérios de Avaliação
 

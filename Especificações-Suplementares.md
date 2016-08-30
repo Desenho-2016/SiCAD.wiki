@@ -4,10 +4,11 @@ Data | Versão | Descrição | Autor |
 26/08|1.0|Principais tópicos do documento|Nicácio Arruda
 28/08|1.1|Acréscimo de tópicos           |Nicácio Arruda
 29/09|1.2|Alterações na estrutura do documento|Nicácio Arruda
+29/09|1.3|Revisão|Sabryna Sousa
 ----
 
 ### 1. Introdução
-Este documento tem a finalidade de documentar todos os requisitos do SICAD que não estão presentes no documento de casos de uso.
+Este documento tem a finalidade de documentar todos os requisitos do SiCAD que não estão presentes no documento de casos de uso.
 
 ### 2. Funcionalidade
 
@@ -17,13 +18,12 @@ Este documento tem a finalidade de documentar todos os requisitos do SICAD que n
 ### 3. Usabilidade
 
 #### 3.1 Fatores Humanos
-* Cores que frequentemente são associadas a formas comuns de daltonismo não devem ser utilizadas
-* A fluidez do sistema é um ponto primordial na utilização, o usuário não quer ter problemas com travamentos, e deseja ter uma experiencia positiva durante o uso. 
-* O tempo de resposta de uma requisição há um administrador do sistema, para a funcionalidade de edição de disciplinas não deve ser superior a  dois dias.
-
+* Cores que frequentemente são associadas as formas comuns de daltonismo não devem ser utilizadas.
+* A fluidez do sistema é um ponto primordial na utilização, o usuário não quer ter problemas com travamentos, e deseja ter uma experiência positiva durante o uso. 
+* A resposta do administrador para uma edição requisitada por um usuário não deve exceder o prazo de dois dias. 
 
 ### 4. Confiabilidade
-O sistema não deve possibilitar a inclusão e a publicação de informações de natureza caluniosa, que venham causar danos morais ou danos a imagem e reputação das pessoas. Para que esse tipo de informação não seja compartilhada no sistema, um administrador do sistema realizará avaliação as informações prestadas pelos usuários do sistema.
+O sistema não deve possibilitar a inclusão e a publicação de informações de natureza caluniosa, que venham causar danos morais ou danos a imagem e reputação das pessoas. Para que esse tipo de informação não seja compartilhada no sistema, o administrador do sistema realizará avaliação as informações prestadas pelos usuários do sistema.
 
 As informações prestadas no sistema não serão imputadas a quaisquer usuários. Toda informação será disponibilizada anônimamente.
 
@@ -31,22 +31,22 @@ As informações prestadas no sistema não serão imputadas a quaisquer usuário
 ### 5. Manutenibilidade
 
 #### 5.1 Adaptabilidade
-* O sistema deve ser flexível para mudanças de padrões
+* O sistema deve ser flexível para mudanças de padrões.
 
 
 #### 5.2 Facilidade de configuração
-O sistema irá se reconfigurar de acordo com a plataforma utilizada pelo usuário. No caso de dispositivos móveis, o web-site terá suas dimensões configuradas para o melhor ajuste sobre a tela do dispositivo.
+O sistema irá se reconfigurar de acordo com a plataforma utilizada pelo usuário. No caso de dispositivos móveis, o website terá suas dimensões configuradas para o melhor ajuste sobre a tela do dispositivo.
 
 ### 6. Restrições de Implementação
-A equipe de desenvolvimento do projeto SiCAD projetou uma solução utilizando a tecnologia RubyonRails, essa decisão foi motivada pela questão do curto prazo para desenvolvimento, e a questão da baixa curva de aprendizagem dessa tecnologia.
+A equipe de desenvolvimento do projeto SiCAD projetou uma solução utilizando a tecnologia Ruby on Rails, essa decisão foi motivada pela questão do curto prazo para desenvolvimento, e a questão da baixa curva de aprendizagem dessa tecnologia.
 
 
 ### 7. Interface
 
-####O prenchimento dos campos nas telas de cadastro devem ser validados pelo sistema antes do envio definitivo das informações
+####O preenchimento dos campos nas telas de cadastro devem ser validados pelo sistema antes do envio definitivo das informações.
 
 ### 8. Restrições de Prazo
-O projeto SiCAD deve ser implementado durante a disciplina de Desenho de Software, por esse motivo, esse projeto tem um prazo definido para entrega no dia 21/11/2016.
+O projeto SiCAD deve ser implementado durante a disciplina de Desenho de Software, por este motivo, esse projeto tem um prazo definido para entrega no dia 21/11/2016.
 
 ### 9. Aspectos Legais
 O software desenvolvido possuirá licença GNU GPL 3.0, portanto é enquadrado como software livre. Dentre as principais características destacam-se:
@@ -57,5 +57,5 @@ O software desenvolvido possuirá licença GNU GPL 3.0, portanto é enquadrado c
 
 ### Padrão
 * O sistema deve apresentar a arquitetura em camadas, além disso deve utilizar o paradigma orientado a objetos.
-* O sistema deve alta coesão nas classes
+* O sistema deve ter alta coesão nas classes
 * O sistema deve possuir baixo acoplamento
