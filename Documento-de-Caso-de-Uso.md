@@ -24,8 +24,8 @@ Este documento visa expor as funcionalidades previstas no sistema SiCAD, de form
 
 > UC-05: [Cadastrar Notas](UC-05)
 
-> UC-06: [Comentar Disciplina](UC-07)
+> UC-06: [Comentar Disciplina](UC-06)
 
-> UC-07: [Excluir Usuário](UC-08)
+> UC-07: [Excluir Usuário](UC-07)
 
-> UC-08: [Projetar Gráfico de Histórico de Disciplina](UC-09)
+> UC-08: [Projetar Gráfico de Histórico de Disciplina](UC-08)
