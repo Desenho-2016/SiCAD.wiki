@@ -1,0 +1,41 @@
+##Diagrama de casos de uso
+
+##Versão<1.0>
+
+
+Data | Versão | Descrição | Autor |
+:---:|:------:|:---------:|:-----:|
+30/08|1.0|Principais tópicos do documento|Nicácio Arruda
+----
+
+###Introdução
+
+####Objetivos
+* Identificar objetos de domínio e classes conceituais 
+* Identificar associações entre classes conceituais 
+* Modelar os atributos e associações adequadas
+* Elaborar modelo de domínio inicial
+
+###Etapas para a criação do modelo de domínio
+
+####1. Encontrar classes conceituais
+
+Para identificar as classes conceituais, utilizou-se duas estratégias:
+* Lista de categorias
+* Identificar substantivos ou frases nominais no [documento de casos de uso](https://github.com/Desenho-2016/SiCAD/wiki/Documento-de-caso-de-Uso)
+
+
+| Categoria de classe conceitual | Exemplos |
+|--------------------------------|----------|
+|                                |          |
+|                                |          |
+|                                |          |
+
+####2. Construir desenho como classes em um diagrama UML
+
+####3. Acrescentar associações e atributos
+
+
+
+
+
