@@ -1,7 +1,7 @@
 ### Dados da Operação
 
 * **Nome**: destruir_disciplina. 
-* **Parâmetros**: disciplina:integer
+* **Parâmetros**: disciplina_id:integer
 
 ### Referências Cruzadas
 
