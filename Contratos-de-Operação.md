@@ -4,4 +4,4 @@
 
 > Operação [Cadastrar Notas](Operação Cadastrar Notas)
 
-> Operação [Manter Disciplinas](Operação Manter Disciplinas)
+> Operação [Cadastrar Disciplina](Operação Criar Disciplina)
