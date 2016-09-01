@@ -1,15 +1,24 @@
+### Histórico de Revisão
+Data | Versão | Descrição | Autor |
+:---:|:------:|:---------:|:-----:|
+31/08|0.5|Versão Inicial| Ruan Nawe |
+01/09|1.0|Atualização dos nomes dos Contratos de Operação| Pedro Sales|
+
 # Contratos de Operação
 
 ## Manter Disciplinas
 
-> Operação [Cadastrar Disciplina](Operação Criar Disciplina)
+> Operação [listarDisciplinas](Operação listarDisciplinas)
 
-> Operação [Editar Disciplina](Operação Editar Disciplina)
+> Operação [visualizarDisciplinas](Operação visualizarDisciplinas)
 
-> Operação [Excluir Disciplina](Operação Excluir Disciplina)
+> Operação [cadastrarDisciplina](Operação cadastrarDisciplina)
 
-> Operação [Listar Disciplinas](Operação Listar Disciplina)
+> Operação [editarDisciplina](Operação editarDisciplina)
+
+> Operação [excluirDisciplina](Operação excluirDisciplina)
+
 
 ## Manter Notas
 
-> Operação [Cadastrar Notas](Operação Cadastrar Notas)
+> Operação [cadastrarNotas](Operação cadastrarNotas)
