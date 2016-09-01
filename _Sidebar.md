@@ -11,3 +11,4 @@
 
 1. [Diagramas de Sequência](Diagramas de Sequência)
 2. [Contratos de operação](https://github.com/Desenho-2016/SiCAD/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
+3. [Diagrama de domínio](https://github.com/Desenho-2016/SiCAD/wiki/Diagrama-de-Dom%C3%ADnio)
