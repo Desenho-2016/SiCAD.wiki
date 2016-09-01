@@ -1,6 +1,6 @@
 ### Dados da Operação
 
-* **Nome**: listaDisciplinas 
+* **Nome**: listaDisciplinas() 
 * **Parâmetros**: idDisciplina: integer  
 
 ### Referências Cruzadas
