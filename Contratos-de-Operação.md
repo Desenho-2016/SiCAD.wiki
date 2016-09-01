@@ -4,4 +4,4 @@
 
 > Operação [Cadastrar Notas](Operação Cadastrar Notas)
 
-> Operação [Excluir Dados Referente as Disciplinas Cursadas](Operação Excluir Dados Referente as Disciplinas Cursadas)
+> Operação [Manter Disciplinas](Operação Manter Disciplinas)
