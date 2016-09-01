@@ -1,5 +1,8 @@
 ### Dados da Operação
 
+* **Nome**: edit. 
+* **Parâmetros**: course_id
+
 ### Referências Cruzadas
 
 1. Caso de Uso 03: [Editar Disciplinas](https://github.com/Desenho-2016/SiCAD/wiki/UC-03#fa03---editar-disciplina)
