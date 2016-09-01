@@ -1,6 +1,6 @@
 # Contratos de Operação
 
-## Manter Dados Nas Disciplinas Cursadas.
+## Manter Disciplinas.
 
 > Operação [Cadastrar Notas](Operação Cadastrar Notas)
 
