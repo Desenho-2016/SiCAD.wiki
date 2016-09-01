@@ -1,6 +1,6 @@
 ### Dados da Operação
 
-* **grades**: create_grades 
+* **Nome**: create
 * **Parâmetros**: (grades: [ ])
 
 ### Referências Cruzadas
