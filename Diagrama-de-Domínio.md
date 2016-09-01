@@ -25,13 +25,17 @@ Para identificar as classes conceituais, utilizou-se duas estratégias:
 * Identificar substantivos ou frases nominais no [documento de casos de uso](https://github.com/Desenho-2016/SiCAD/wiki/Documento-de-caso-de-Uso)
 
 
-| Categoria de classe conceitual | Exemplos |
+| Categoria de classe conceitual | Classe identificada|
 |--------------------------------|----------|
-|                                |          |
+|Papéis de pessoas ou organizações relacionadas á transação; atores nos casos de uso|Administrador, Aluno|
 |                                |          |
 |                                |          |
 
 ####2. Construir desenho como classes em um diagrama UML
+
+![](https://github.com/Desenho-2016/Desenho/wiki/img/Class Diagram 0.png)
+
+
 
 ####3. Acrescentar associações e atributos
 
