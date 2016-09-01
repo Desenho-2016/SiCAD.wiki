@@ -2,7 +2,7 @@
 
 ### Referências Cruzadas
 
-1. Caso de Uso 03: [Excluir Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03)
+1. Caso de Uso 03: [Listar Disciplinas](https://github.com/Desenho-2016/SiCAD/wiki/UC-03)
 
 ### Pré-Condições
 
