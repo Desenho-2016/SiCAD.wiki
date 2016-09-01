@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor |
 01/09|0.3|Atualização de Diagramas | Pedro Sales |
 01/09|0.4|Associação com Contratos de Operação| Pedro Sales|
 01/09|0.8|Evolução do contrato de operação| Pedro Sales|
-01/09|0.8|Reorganização de Diagramas e Contratos de Operação| Pedro Sales|
+01/09|1.0|Reorganização de Diagramas e Contratos de Operação| Pedro Sales|
 
 #Manter Disciplina
 
