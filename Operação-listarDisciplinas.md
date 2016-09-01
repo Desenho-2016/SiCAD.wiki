@@ -1,3 +1,10 @@
+### Histórico de Revisão
+Data | Versão | Descrição | Autor |
+:---:|:------:|:---------:|:-----:|
+31/08|0.3|Versão Inicial| Ruan Nawe |
+01/09|0.4|Evolução do contrato de operação| Pedro Sales|
+01/09|1.0|Atualização das Pré- Condições e Pós-Condições| Pedro Sales|
+
 ### Dados da Operação
 
 * **Nome**: listaDisciplinas() 
