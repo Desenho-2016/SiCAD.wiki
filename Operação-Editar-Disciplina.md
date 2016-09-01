@@ -1,7 +1,7 @@
 ### Dados da Operação
 
 * **Nome**: editar_disciplina. 
-* **Parâmetros**: course:integer
+* **Parâmetros**: course_id:integer
 
 ### Referências Cruzadas
 
