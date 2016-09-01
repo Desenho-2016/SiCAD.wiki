@@ -1,7 +1,7 @@
 ### Dados da Operação
 
 * **Cadastrar Notas**: create_grades
-* **Parâmetros**: (grades: string)
+* **Parâmetros**: (grades: integer)
 
 ### Referências Cruzadas
 
