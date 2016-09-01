@@ -10,4 +10,4 @@
 
 > Operação [Excluir Disciplina](Operação Excluir Disciplina)
 
-> Operação [Listar Disciplina](Operação Listar Disciplina)
+> Operação [Visualizar Disciplina](Operação Listar Disciplina)
