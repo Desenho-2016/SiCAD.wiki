@@ -8,7 +8,7 @@
 
 > Operação [Excluir Disciplina](Operação Excluir Disciplina)
 
-> Operação [Visualizar Disciplina](Operação Listar Disciplina)
+> Operação [Listar Disciplinas](Operação Listar Disciplina)
 
 ## Manter Notas
 
