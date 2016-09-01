@@ -1,6 +1,6 @@
 ### Dados da Operação
 
-* **Nome**: criar_notas
+* **Nome**: cadastrarNotas()
 * **Parâmetros**: (notas: [ ])
 
 ### Referências Cruzadas
