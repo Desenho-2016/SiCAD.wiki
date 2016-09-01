@@ -1,4 +1,4 @@
-#  Sistema de Planejamento e Monitoramento de Desempenho
+#  Sistema de Compartilhamento e Avaliação de Desempenho (SiCAD)
 
 ### Integrantes
 ---
