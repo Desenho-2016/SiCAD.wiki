@@ -1,7 +1,7 @@
 ### Dados da Operação
 
 * **Nome**: destroy. 
-* **Parâmetros**: course_id
+* **Parâmetros**: course_id:integer
 
 ### Referências Cruzadas
 
