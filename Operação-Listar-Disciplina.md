@@ -1,7 +1,7 @@
 ### Dados da Operação
 
 * **Nome**: mostrar_disciplina 
-* **Parâmetros**: disciplina:intger  
+* **Parâmetros**: disciplina_id:intger  
 
 ### Referências Cruzadas
 
