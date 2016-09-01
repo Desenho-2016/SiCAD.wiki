@@ -4,7 +4,7 @@
 * **Parâmetros**: course, position_of_course_in_program, teacher, amount_evaluation, weight_evaluation, grades.
 ### Referências Cruzadas
 
-1. Caso de Uso 05: [Cadastrar Disciplinas](https://github.com/Desenho-2016/SiCAD/wiki/UC-03)
+1. Caso de Uso 03: [Cadastrar Disciplinas](https://github.com/Desenho-2016/SiCAD/wiki/UC-03)
 
 ### Pré-Condições
 
