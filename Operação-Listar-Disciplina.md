@@ -1,5 +1,8 @@
 ### Dados da Operação
 
+* **Nome**: show 
+* **Parâmetros**: course_id  
+
 ### Referências Cruzadas
 
 1. Caso de Uso 03: [Visualizar Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03#fa02---visualizar-disciplina)
