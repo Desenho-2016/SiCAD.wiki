@@ -12,7 +12,7 @@ Data | Versão | Descrição | Autor |
 
 ### Referências Cruzadas
 
-1. Caso de Uso 03: [Cadastrar Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03#cadastrar-disciplina)
+1. Caso de Uso 03: [Manter Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03#cadastrar-disciplina)
 
 ### Pré-Condições
 
