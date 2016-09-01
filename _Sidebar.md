@@ -7,6 +7,7 @@
 5. [Glossário](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio)
 6. [Especificações Suplementares](https://github.com/Desenho-2016/Desenho/wiki/Especifica%C3%A7%C3%B5es-Suplementares)
 
-**Documentos de Design**
+**Fase Elaboração**
 
-1. [Contratos de operação](https://github.com/Desenho-2016/SiCAD/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
+1. [Diagramas de Sequência](Diagramas de Sequência)
+2. [Contratos de operação](https://github.com/Desenho-2016/SiCAD/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
