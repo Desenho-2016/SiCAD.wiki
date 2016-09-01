@@ -9,3 +9,5 @@
 > Operação [Editar Disciplina](Operação Editar Disciplina)
 
 > Operação [Excluir Disciplina](Operação Excluir Disciplina)
+
+> Operação [Listar Disciplina](Operação Listar Disciplina)
