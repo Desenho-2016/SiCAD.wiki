@@ -6,7 +6,7 @@ Data | Versão | Descrição | Autor |
 
 ## 1. Introdução
 
-Este documento tem como objetivo descrever as tarefas a serem realizadas durante a iteração 3 na fase de Construção do Sistema de Compartilhamento e Avaliação de Desempenho (SiCAD).
+Este documento tem como objetivo descrever as tarefas a serem realizadas durante a iteração 3 na fase de Elaboração do Sistema de Compartilhamento e Avaliação de Desempenho (SiCAD).
 
 ## 2. Plano
 
