@@ -1,7 +1,7 @@
 ### Dados da Operação
 
-* **Nome**: create
-* **Parâmetros**: (grades: [ ])
+* **Nome**: criar_notas
+* **Parâmetros**: (notas: [ ])
 
 ### Referências Cruzadas
 
