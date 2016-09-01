@@ -2,6 +2,7 @@
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 28/08|0.1|Versão Inicial| Sabryna Sousa |
+31/08|0.2|Cronograma|Sabryna Sousa
 
 
 ## 1. Introdução
@@ -19,7 +20,7 @@ Início| Término | Atividade | Responsável |
 29/09 | 31/09   | Elaboração do Contrato de Operação | Ruan Nawe
 29/09 | 31/09   | Construção do Diagrama de Classes | Sabryna Sousa
 29/09 | 31/09   | Construção do Diagrama de Sequências | Pedro Sales
-29/09 | 31/09   | Implementação do Caso de Uso priorizado | Todos
+29/09 | 31/09   | Implementação do UC-03| Todos
 31/09 | 01/09   | Revisão dos artefatos | Todos
 
 
