@@ -33,8 +33,7 @@ Para identificar as classes conceituais, utilizou-se duas estratégias:
 
 ####2. Construir desenho como classes em um diagrama UML
 
-![](https://github.com/Desenho-2016/Desenho/wiki/img/Class Diagram 0.png)
-
+![](file:///C:/Users/361334/Desktop/Desenho.png)
 
 
 ####3. Acrescentar associações e atributos
