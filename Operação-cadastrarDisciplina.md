@@ -8,7 +8,7 @@ Data | Versão | Descrição | Autor |
 ### Dados da Operação
 
 * **Nome**: cadastrarDisciplina. 
-* **Parâmetros**: (nomeDisciplina: string, avaliações: [], posicaoFluxo: integer, professor: string, pesoAvaliacoes[float], notasUsuario: [float], usuario: Usuario)
+* **Parâmetros**: nomeDisciplina: string, avaliações: [], posicaoFluxo: integer, professor: string, pesoAvaliacoes[float], notasUsuario: [float], usuario: Usuario
 
 ### Referências Cruzadas
 
