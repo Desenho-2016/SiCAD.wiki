@@ -4,13 +4,7 @@
 
 ![](https://github.com/Desenho-2016/Desenho/wiki/img/Manter Disciplina.png)
 
-### Cadastrar Notas
-
-![](https://github.com/Desenho-2016/Desenho/wiki/img/Cadastrar Nota.png)
-
-## Contratos de Operação
-
-### Manter Disciplinas
+#### Contratos de Operação
 
 > Operação [listarDisciplinas](Operação listarDisciplinas)
 
@@ -23,6 +17,10 @@
 > Operação [excluirDisciplina](Operação excluirDisciplina)
 
 
-### Manter Notas
+### Cadastrar Notas
+
+![](https://github.com/Desenho-2016/Desenho/wiki/img/Cadastrar Nota.png)
+
+#### Contratos de Operação
 
 > Operação [cadastrarNotas](Operação cadastrarNotas)
