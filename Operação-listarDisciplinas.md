@@ -7,17 +7,17 @@ Data | Versão | Descrição | Autor |
 
 ### Dados da Operação
 
-* **Nome**: listaDisciplinas() 
-* **Parâmetros**: idDisciplina: integer  
+* **Nome**: listarDisciplinas() 
 
 ### Referências Cruzadas
 
-1. Caso de Uso 03: [Visualizar Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03#fa02---visualizar-disciplina)
+1. Caso de Uso 03: [Manter Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03)
 
 ### Pré-Condições
 
-* O Usuário deve estar logado no sistema para que possa executar este caso de uso
+* Um usuário preveamente cadastrado já acessou o sistema e acessou a página Disciplinas.
 
 ### Pós-Condições
 
-* As informações cadastradas/editadas devem encontrar-se disponíveis para visualização após o devido fim do fluxo.
+* A instância de Disciplina solicitada não é modificada ao final da operação
+* O usuário tem acesso às informações cadastradas da disciplina
