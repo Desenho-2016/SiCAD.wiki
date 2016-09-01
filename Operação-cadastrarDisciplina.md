@@ -25,7 +25,7 @@ Data | Versão | Descrição | Autor |
 * _disciplina.nomeDisciplina_ tornou-se o identificador da disciplina no sistema.
 * _disciplina.professor_ tornou-se o professor lecionante da disciplina. 
 * _disciplina.posicaoFluxo_ tornou-se a posicao da disciplina no fluxo do curso.
-* _disciplina.avaliacoes_ tornou-se as avaliações apicadas na disciplina no decorrer do semestre.
+* _disciplina.avaliacoes_ tornou-se as avaliações apicadas na disciplina no decorrer do semestre, bem como o peso de cada uma.
 * As notas (notasUsuario), bem como o usuário, foram associadas à _disciplina_.
 
  
