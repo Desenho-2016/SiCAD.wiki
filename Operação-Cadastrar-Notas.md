@@ -1,7 +1,7 @@
 ### Dados da Operação
 
 * **grades**: create_grades 
-* **Parâmetros**: (grades: [])
+* **Parâmetros**: (grades: [ ])
 
 ### Referências Cruzadas
 
