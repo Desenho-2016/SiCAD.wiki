@@ -1,6 +1,6 @@
 ## Manter Disciplina
 
-![](https://github.com/Desenho-2016/Desenho/wiki/img/Manter Disciplina2.png)
+![](https://github.com/Desenho-2016/Desenho/wiki/img/Manter Disciplina.png)
 
 ## Cadastrar Notas
 
