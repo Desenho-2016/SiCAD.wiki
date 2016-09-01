@@ -1,6 +1,6 @@
 # Contratos de Operação
 
-## Manter Disciplinas.
+## Manter Disciplinas
 
 > Operação [Cadastrar Disciplina](Operação Criar Disciplina)
 
@@ -10,6 +10,6 @@
 
 > Operação [Visualizar Disciplina](Operação Listar Disciplina)
 
-## Manter Notas.
+## Manter Notas
 
 > Operação [Cadastrar Notas](Operação Cadastrar Notas)
