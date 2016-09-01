@@ -1,0 +1,31 @@
+### Histórico de Revisão
+Data | Versão | Descrição | Autor |
+:---:|:------:|:---------:|:-----:|
+31/08|0.3|Versão Inicial| Ruan Nawe |
+01/09|0.4|Evolução do contrato de operação| Pedro Sales|
+01/09|1.0|Atualização das Pré- Condições e Pós-Condições| Pedro Sales|
+
+### Dados da Operação
+
+* **Nome**: cadastrarDisciplina. 
+* **Parâmetros**: (nomeDisciplina: string, avaliações: [], posicaoFluxo: integer, professor: string, pesoAvaliacoes[float], notasUsuario: [float], usuario: Usuario)
+
+### Referências Cruzadas
+
+1. Caso de Uso 03: [Cadastrar Disciplina](https://github.com/Desenho-2016/SiCAD/wiki/UC-03#cadastrar-disciplina)
+
+### Pré-Condições
+
+* O Usuário deve estar logado no sistema para realizar a operação.
+
+### Pós-Condições
+
+* Foi criada uma instância _disciplina_ de Disciplina (criação da instância)
+* _disciplina foi populada com os dados inerentes à Disciplina.
+* _disciplina.nomeDisciplina_ tornou-se o identificador da disciplina no sistema.
+* _disciplina.professor_ tornou-se o professor lecionante da disciplina. 
+* _disciplina.posicaoFluxo_ tornou-se a posicao da disciplina no fluxo do curso.
+* _disciplina.avaliacoes_ tornou-se as avaliações apicadas na disciplina no decorrer do semestre.
+* As notas (notasUsuario), bem como o usuário, foram associadas à _disciplina_.
+
+ 
