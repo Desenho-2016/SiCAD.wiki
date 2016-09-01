@@ -1,3 +1,12 @@
+### Histórico de Revisão
+Data | Versão | Descrição | Autor |
+:---:|:------:|:---------:|:-----:|
+31/08|0.1|Versão Inicial| Pedro Sales |
+31/08|0.2|Atualização de Diagramas | Pedro Sales |
+01/09|0.3|Atualização de Diagramas | Pedro Sales |
+01/09|0.4|Associação com Contratos de Operação| Pedro Sales|
+01/09|0.8|Evolução do contrato de operação| Pedro Sales|
+01/09|0.8|Reorganização de Diagramas e Contratos de Operação| Pedro Sales|
 
 #Manter Disciplina
 
