@@ -15,5 +15,5 @@ A fase de elaboração é a fase arquitetural, em que a maioria dos requisitos s
 * [Iteração 2 - Elaboração](https://github.com/Desenho-2016/SiCAD/wiki/Itera%C3%A7%C3%A3o-2)
 * [Iteração 3 - Elaboração](https://github.com/Desenho-2016/SiCAD/wiki/Itera%C3%A7%C3%A3o-3)
 
-### Fase de Construção
+
 
