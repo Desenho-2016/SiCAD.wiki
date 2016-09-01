@@ -1,10 +1,9 @@
-## Diagramas de Sequência
 
-###Manter Disciplina
+##Manter Disciplina
 
 ![](https://github.com/Desenho-2016/Desenho/wiki/img/Manter Disciplina.png)
 
-#### Contratos de Operação
+### Contratos de Operação
 
 > Operação [listarDisciplinas](Operação listarDisciplinas)
 
@@ -17,10 +16,10 @@
 > Operação [excluirDisciplina](Operação excluirDisciplina)
 
 
-### Cadastrar Notas
+## Cadastrar Notas
 
 ![](https://github.com/Desenho-2016/Desenho/wiki/img/Cadastrar Nota.png)
 
-#### Contratos de Operação
+### Contratos de Operação
 
 > Operação [cadastrarNotas](Operação cadastrarNotas)
