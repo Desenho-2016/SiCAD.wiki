@@ -19,5 +19,5 @@ Data | Versão | Descrição | Autor |
 
 ### Pós-Condições
 
-* A instância de Disciplina solicitada não é modificada ao final da operação
-* O usuário tem acesso às informações cadastradas da disciplina
+* As instâncias de Disciplina apresentadas não são modificadas ao final da operação
+* O usuário tem acesso aos nomes identificadores das disciplinas cadastradas no sistema.
