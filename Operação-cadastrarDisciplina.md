@@ -16,7 +16,7 @@ Data | Versão | Descrição | Autor |
 
 ### Pré-Condições
 
-* O Usuário deve estar logado no sistema para realizar a operação.
+* Um usuário preveamente cadastrado já acessou o sistema e acessou a página de cadastro de disciplina.
 
 ### Pós-Condições
 
