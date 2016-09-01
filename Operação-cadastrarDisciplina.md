@@ -8,7 +8,7 @@ Data | Versão | Descrição | Autor |
 ### Dados da Operação
 
 * **Nome**: cadastrarDisciplina. 
-* **Parâmetros**: nomeDisciplina: string, avaliações: [], posicaoFluxo: integer, professor: string, pesoAvaliacoes[float], notasUsuario: [float], usuario: Usuario
+* **Parâmetros**: nomeDisciplina: string, avaliações: [], posicaoFluxo: integer, professor: string, pesoAvaliacoes[float], notasUsuario: [float], semestreUsuario: Semestre, usuario: Usuario
 
 ### Referências Cruzadas
 
@@ -26,6 +26,6 @@ Data | Versão | Descrição | Autor |
 * _disciplina.professor_ tornou-se o professor lecionante da disciplina. 
 * _disciplina.posicaoFluxo_ tornou-se a posicao da disciplina no fluxo do curso.
 * _disciplina.avaliacoes_ tornou-se as avaliações apicadas na disciplina no decorrer do semestre, bem como o peso de cada uma.
-* As notas (notasUsuario), bem como o usuário, foram associadas à _disciplina_.
+* As notas (notasUsuario), bem como o _usuário_ e o _semestreUsuario_, foram associadas à _disciplina_.
 * As notas associadas estão disponíveis para futuras operações
  
