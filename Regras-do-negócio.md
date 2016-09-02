@@ -36,7 +36,7 @@
 
 > 18: [Alertas de compromisso](Regra-de-Negócio%3A-%5B18%5D)
 
-> 19: [Campos avaliativos](Regra-de-Negócio%3A-%5B19%5D)
+> 19: [Restrições de acesso](Regra-de-Negócio%3A-%5B19%5D)
 
 > 20: [Campos avaliativos](Regra-de-Negócio%3A-%5B20%5D)
 
