@@ -1,6 +1,6 @@
 ## RN09: Feedbacks do sistema ao usuário
 
-Quando o Administrador logar, receberá uma notificação alertando: "Nova Disciplina editada: (Nome da Disciplina)
+Quando o Administrador logar, receberá uma notificação alertando: "Nova Disciplina editada: (Nome da Disciplina)"
 
 ### Sumário de Regras de Negócio
 
