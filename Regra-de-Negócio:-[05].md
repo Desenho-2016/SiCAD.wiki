@@ -3,8 +3,11 @@
 | Campo | Formato | Exceção no Formato | Espaço  Reservado |
 |-------|---------|------------|-------------------|
 | Carga horária dedicada a disciplina | XX | Caracteres Especiais e Letras | 2 números |
-| Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
 | Período que cursou a disciplina | XX/XXXX | Caracteres Especiais e Letras | 6 números |
+| Professor que ministrou a disciplina | Livre | Caracteres Especiais e números | 50 caracteres |
+| Peso das avaliações | - | Caracteres Especiais e Letras | 2 números |
+| Nota das avaliações | - | Caracteres Especiais e Letras | 2 números |
+| Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
 
 ### Sumário de Regras de Negócio
 
