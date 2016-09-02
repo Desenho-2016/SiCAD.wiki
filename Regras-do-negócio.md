@@ -24,4 +24,4 @@
 
 > 12: [Regras de substituições](Regra-de-Negócio%3A-%5B12%5D)
 
-> 13: [Chaves primárias](Regra-de-Negócio%3A-%5B13%5D)
+> 13: [Inclusões dinâmicas](Regra-de-Negócio%3A-%5B13%5D)
