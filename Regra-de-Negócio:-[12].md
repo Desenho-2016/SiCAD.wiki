@@ -41,7 +41,3 @@ O 'X' é substituído pelo número (ordinal) da avaliação.
 > 18: [Alertas de compromisso](Regra-de-Negócio%3A-%5B18%5D)
 
 > 19: [Restrições de acesso](Regra-de-Negócio%3A-%5B19%5D)
-
-> 20: [Campos avaliativos](Regra-de-Negócio%3A-%5B20%5D)
-
-> 21: [Campos avaliativos](Regra-de-Negócio%3A-%5B21%5D)
