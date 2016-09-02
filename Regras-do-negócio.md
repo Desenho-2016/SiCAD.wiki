@@ -29,3 +29,15 @@
 > 14: [Gráfico de barras](Regra-de-Negócio%3A-%5B14%5D)
 
 > 15: [Gráfico de linhas](Regra-de-Negócio%3A-%5B15%5D)
+
+> 16: [Campos avaliativos](Regra-de-Negócio%3A-%5B16%5D)
+
+> 17: [Campos avaliativos](Regra-de-Negócio%3A-%5B17%5D)
+
+> 18: [Campos avaliativos](Regra-de-Negócio%3A-%5B18%5D)
+
+> 19: [Campos avaliativos](Regra-de-Negócio%3A-%5B19%5D)
+
+> 20: [Campos avaliativos](Regra-de-Negócio%3A-%5B20%5D)
+
+> 21: [Campos avaliativos](Regra-de-Negócio%3A-%5B21%5D)
