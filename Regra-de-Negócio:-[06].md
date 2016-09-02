@@ -1,4 +1,4 @@
-## RN06: Caractere especial de Exibição
+## RN06: Caractere Especial de Exibição
 
 O campo senha, quando o usuário digitar qualquer informação, não deve ser mostrado o que foi digitado, mas sim “*” no lugar dos caracteres informados. O campo senha deve conter no mínimo 6 caracteres. 
 
