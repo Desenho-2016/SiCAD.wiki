@@ -1,4 +1,4 @@
-## RN10: Confirmações do usuário
+## RN11: Confirmações do usuário
 
 É apresentado o alerta: "Deseja excluir a disciplina?" com as opções "OK" e "Cancelar".
 
