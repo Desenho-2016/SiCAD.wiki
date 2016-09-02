@@ -3,24 +3,24 @@ Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 02/09|0.1|Primeira versão do Caso de Uso *Confirmar Alterações*| Pedro Sales |
 
-## UC-07: Avaliar Comentários
->[Descrição](UC-05#descrição)
+## UC-08: Avaliar Comentários
+>[Descrição](UC-08#descrição)
 
->[Atores](UC-05#atores)
+>[Atores](UC-08#atores)
 
->[Pré-Condições](UC-05#pré-condições)
+>[Pré-Condições](UC-08#pré-condições)
 
->[Fluxos de Evento](UC-05#fluxos-de-eventos)
+>[Fluxos de Evento](UC-08#fluxos-de-eventos)
 
->>[Fluxo Básico](UC-05#fluxo-básico)
+>>[Fluxo Básico](UC-08#fluxo-básico)
 
->>[Fluxo Alternativo](UC-05#fluxo-alternativo)
+>>[Fluxo Alternativo](UC-08#fluxo-alternativo)
 
->>[Fluxo de Exceção](UC-05#fluxo-de-exceção)
+>>[Fluxo de Exceção](UC-08#fluxo-de-exceção)
 
->[Regras de Negócio](UC-05#regras-de-negócio)
+>[Regras de Negócio](UC-08#regras-de-negócio)
 
->[Pós-Condições](UC-05#pós-condições)
+>[Pós-Condições](UC-08#pós-condições)
 
 
 ### Descrição
