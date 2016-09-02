@@ -22,6 +22,6 @@
 
 > 11: [Confirmações do usuário](Regra-de-Negócio%3A-%5B11%5D)
 
-> 12: [Chaves primárias](Regra-de-Negócio%3A-%5B12%5D)
+> 12: [Regras de substituições](Regra-de-Negócio%3A-%5B12%5D)
 
 > 13: [Chaves primárias](Regra-de-Negócio%3A-%5B13%5D)
