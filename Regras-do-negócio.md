@@ -11,3 +11,7 @@
 > 05: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
 
 > 06: [Caractere especial para exibição](Regra-de-Negócio%3A-%5B06%5D)
+
+> 07: [Termos de uso](Regra-de-Negócio%3A-%5B07%5D)
+
+> 08: [Chaves primárias](Regra-de-Negócio%3A-%5B08%5D)
