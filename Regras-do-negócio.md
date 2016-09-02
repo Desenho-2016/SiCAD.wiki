@@ -20,7 +20,7 @@
 
 > 10: [Informações prévias](Regra-de-Negócio%3A-%5B10%5D)
 
-> 11: [Chaves primárias](Regra-de-Negócio%3A-%5B11%5D)
+> 11: [Confirmações do usuário](Regra-de-Negócio%3A-%5B11%5D)
 
 > 12: [Chaves primárias](Regra-de-Negócio%3A-%5B12%5D)
 
