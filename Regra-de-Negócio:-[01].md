@@ -11,7 +11,7 @@
 | Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
 | Período que cursou a disciplina | XX/XXXX | Caracteres Especiais e Letras | 6 números |
 
-1: O usuário além da senha terá que informar o campo de confirmação de senha. para que o mesmo possa ter certeza que digitou corretamente a senha desejada.
+1: Além de informar a senha, o usuário terá que informar o campo de confirmação de senha, para que o sistema certifique que o usuário digitou corretamente a senha.
 
 ### Sumário de Regras de Negócio
 
