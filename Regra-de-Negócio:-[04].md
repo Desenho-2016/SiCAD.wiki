@@ -1,6 +1,6 @@
 ## Regra de Negócio 04: Desativar conta
 
-Para desativar sua conta, é necessário que o usuário clique no botão de deletar conta, e depois confirme a operação.
+A operação de desativar conta é uma operação crítica, neste caso, ela necessita de confirmação por parte do usuário para ser efetivada.
 
 ### Sumário de Regras de Negócio
 
