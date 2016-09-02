@@ -3,7 +3,7 @@ Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 02/09|0.1|Primeira versão do Caso de Uso *Confirmar Alterações*| Pedro Sales |
 
-## UC-05: Cadastrar Notas
+## UC-04: Confirmar Alterações
 >[Descrição](UC-05#descrição)
 
 >[Atores](UC-05#atores)
