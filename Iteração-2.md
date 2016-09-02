@@ -17,9 +17,9 @@ Início| Término | Atividade | Responsável |
 :----:|:-------:|:---------:|:-----------:|
 29/09 | 29/09   | Reunião para definir tarefas | Todos
 29/09 | 30/09   | Construção do Modelo de Domínio | Nicácio Arruda
-29/09 | 31/09   | Elaboração do Contrato de Operação | Ruan Nawe
-29/09 | 31/09   | Construção do Diagrama de Classes | Sabryna Sousa
-29/09 | 31/09   | Construção do Diagrama de Sequências | Pedro Sales
+29/09 | 31/09   | Elaboração dos Contratos de Operação | Ruan Nawe e Pedro Sales
+29/09 | 31/09   | Construção do Diagrama de Classes | Sabryna Sousa e Nicácio Arruda
+29/09 | 31/09   | Construção do Diagrama de Sequência | Pedro Sales
 29/09 | 31/09   | Implementação do UC-03| Todos
 31/09 | 01/09   | Revisão dos artefatos | Todos
 
