@@ -15,3 +15,5 @@ O campo senha, quando o usuário digitar qualquer informação, não deve ser mo
 > 05: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
 
 > 06: Caractere especial para exibição
+
+> 07: [Termos de uso](Regra-de-Negócio%3A-%5B07%5D)
