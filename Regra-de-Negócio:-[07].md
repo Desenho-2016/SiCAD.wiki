@@ -10,10 +10,39 @@ Caso seja o primeiro acesso do usuário, o mesmo deve aceitar ou não os termos 
 
 > 03: [Campos no qual o administrador pode criar, ler, atualizar e excluir](Regra-de-Negócio%3A-%5B03%5D)
 
-> 04: [Desativar conta](Regra-de-Negócio%3A-%5B04%5D)
+> 04: [Exclusão de um usuário](Regra-de-Negócio%3A-%5B04%5D)
 
 > 05: [Campos a serem preenchidos pelo usuário ao informar seus dados na disciplina](Regra-de-Negócio%3A-%5B05%5D)
 
 > 06: [Caractere especial para exibição](Regra-de-Negócio%3A-%5B06%5D)
 
+> 07: [Termos de uso](Regra-de-Negócio%3A-%5B07%5D)
+
+> 08: [Chaves primárias](Regra-de-Negócio%3A-%5B08%5D)
+
+> 09: [Feedbacks do sistema ao usuário](Regra-de-Negócio%3A-%5B09%5D)
+
+> 10: [Informações prévias](Regra-de-Negócio%3A-%5B10%5D)
+
+> 11: [Confirmações do usuário](Regra-de-Negócio%3A-%5B11%5D)
+
+> 12: [Regras de substituições](Regra-de-Negócio%3A-%5B12%5D)
+
+> 13: [Inclusões dinâmicas](Regra-de-Negócio%3A-%5B13%5D)
+
+> 14: [Gráfico de barras](Regra-de-Negócio%3A-%5B14%5D)
+
+> 15: [Gráfico de linhas](Regra-de-Negócio%3A-%5B15%5D)
+
+> 16: [Campos avaliativos](Regra-de-Negócio%3A-%5B16%5D)
+
+> 17: [Redirecionamentos](Regra-de-Negócio%3A-%5B17%5D)
+
+> 18: [Alertas de compromisso](Regra-de-Negócio%3A-%5B18%5D)
+
+> 19: [Restrições de acesso](Regra-de-Negócio%3A-%5B19%5D)
+
+> 20: [Campos avaliativos](Regra-de-Negócio%3A-%5B20%5D)
+
+> 21: [Campos avaliativos](Regra-de-Negócio%3A-%5B21%5D)
 > 07: Termos de uso
