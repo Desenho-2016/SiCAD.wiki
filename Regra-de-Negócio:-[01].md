@@ -6,6 +6,8 @@
 | E-mail | xxxx@xxx.xxx... | - | 150 Caracteres |
 | Senha ¹ | Livre | - | 12 Caracteres |
 | Carga horária dedicada a disciplina | XX | Caracteres Especiais e Letras | 2 números |
+| Peso das avaliações | - | Caracteres Especiais e Letras | 2 números |
+| Nota das avaliações | - | Caracteres Especiais e Letras | 2 números |
 | Menção | XX | Números e Caracteres Especiais | 2 Caracteres |
 | Período que cursou a disciplina | XX/XXXX | Caracteres Especiais e Letras | 6 números |
 
