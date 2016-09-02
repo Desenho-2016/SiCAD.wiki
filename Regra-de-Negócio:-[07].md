@@ -1,6 +1,6 @@
 ## RN07: Termos de Uso
 
-Caso seja o primeiro acesso do usuário, o mesmo deve aceitar ou não os termos de uso da plataforma apresentados neste passo
+O site deve disponibilizar um documento que descreva os termos e regras de utilização da aplicação. Todo usuário que deseja utilizar os recursos da aplicação deve antes concordar com os termos e regras de uso, de modo que, uma vez concordado com as regras impostas,  a responsabilidade durante o uso do software seja transferida para o usuário.
 
 ### Sumário de Regras de Negócio
 
