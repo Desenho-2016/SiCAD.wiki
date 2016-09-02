@@ -15,3 +15,13 @@
 > 07: [Termos de uso](Regra-de-Negócio%3A-%5B07%5D)
 
 > 08: [Chaves primárias](Regra-de-Negócio%3A-%5B08%5D)
+
+> 09: [Chaves primárias](Regra-de-Negócio%3A-%5B09%5D)
+
+> 10: [Chaves primárias](Regra-de-Negócio%3A-%5B10%5D)
+
+> 11: [Chaves primárias](Regra-de-Negócio%3A-%5B11%5D)
+
+> 12: [Chaves primárias](Regra-de-Negócio%3A-%5B12%5D)
+
+> 13: [Chaves primárias](Regra-de-Negócio%3A-%5B13%5D)
