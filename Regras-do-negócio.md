@@ -32,7 +32,7 @@
 
 > 16: [Campos avaliativos](Regra-de-Negócio%3A-%5B16%5D)
 
-> 17: [Campos avaliativos](Regra-de-Negócio%3A-%5B17%5D)
+> 17: [Redirecionamentos](Regra-de-Negócio%3A-%5B17%5D)
 
 > 18: [Campos avaliativos](Regra-de-Negócio%3A-%5B18%5D)
 
