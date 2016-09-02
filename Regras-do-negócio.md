@@ -25,3 +25,7 @@
 > 12: [Regras de substituições](Regra-de-Negócio%3A-%5B12%5D)
 
 > 13: [Inclusões dinâmicas](Regra-de-Negócio%3A-%5B13%5D)
+
+> 14: [Gráfico de barras](Regra-de-Negócio%3A-%5B14%5D)
+
+> 15: [Gráfico de linhas](Regra-de-Negócio%3A-%5B15%5D)
