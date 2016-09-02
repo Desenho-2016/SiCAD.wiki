@@ -1,4 +1,4 @@
-## RN07: Termos de Uso
+## RN08: Chaves primárias
 
 O E-mail de cada usuário deve ser único no sistema, não permitindo o re-cadastro de e-mails.
 
