@@ -18,7 +18,7 @@
 
 > 09: [Feedbacks do sistema ao usuário](Regra-de-Negócio%3A-%5B09%5D)
 
-> 10: [Chaves primárias](Regra-de-Negócio%3A-%5B10%5D)
+> 10: [Informações prévias](Regra-de-Negócio%3A-%5B10%5D)
 
 > 11: [Chaves primárias](Regra-de-Negócio%3A-%5B11%5D)
 
