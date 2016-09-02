@@ -1,6 +1,7 @@
-## Regra de Negócio 04: Desativar conta
+## Regra de Negócio 04: Exclusão de conta
 
-A operação de desativar conta é uma operação crítica, neste caso, ela necessita de confirmação por parte do usuário para ser efetivada.
+A operação de exclusão da conta é uma operação crítica e pode ser executado por Administrador ou por um Aluno.
+Para ambos os casos, é necessário que o ator que deseja realizar a exclusão confirme a ação. Esse mecanismo diminui as chances de exclusões por engano.
 
 ### Sumário de Regras de Negócio
 
