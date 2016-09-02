@@ -1,4 +1,4 @@
-## RN07: Termo de Uso
+## RN07: Termos de Uso
 
 Caso seja o primeiro acesso do usuário, o mesmo deve aceitar ou não os termos de uso da plataforma apresentados neste passo
 
@@ -16,4 +16,4 @@ Caso seja o primeiro acesso do usuário, o mesmo deve aceitar ou não os termos 
 
 > 06: [Caractere especial para exibição](Regra-de-Negócio%3A-%5B06%5D)
 
-> 07: Termo de uso
+> 07: Termos de uso
