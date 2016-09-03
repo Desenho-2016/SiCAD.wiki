@@ -33,7 +33,7 @@ Para identificar as classes conceituais, utilizou-se duas estratégias:
 
 ####2. Construir desenho como classes em um diagrama UML
 
-
+![Modelo de Dominio](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/ModeloDominio.png)
 
 ####3. Acrescentar associações e atributos
 
