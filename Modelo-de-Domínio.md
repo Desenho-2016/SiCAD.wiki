@@ -1,11 +1,8 @@
-##Diagrama de casos de uso
-
-##Versão<1.0>
-
 
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 30/08|1.0|Principais tópicos do documento|Nicácio Arruda
+02/09|1.1|Modelo de Domínio - UML |Sabryna Sousa
 ----
 
 ###Introdução
