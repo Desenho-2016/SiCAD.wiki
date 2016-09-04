@@ -40,4 +40,4 @@
 
 > 20: [Requisitos para logar no sistema](Regra-de-Negócio%3A-%5B20%5D)
 
-> 21> [Notificações do sistema](Regra-de-Negócio%3A-%5B21%5D)
+> 21: [Notificações do sistema](Regra-de-Negócio%3A-%5B21%5D)
