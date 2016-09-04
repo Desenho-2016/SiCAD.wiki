@@ -38,5 +38,5 @@
 
 > 19: [Restrições de acesso](Regra-de-Negócio%3A-%5B19%5D)
 
-> 19: [Requisitos para logar no sistema](Regra-de-Negócio%3A-%5B20%5D)
+> 20: [Requisitos para logar no sistema](Regra-de-Negócio%3A-%5B20%5D)
 
