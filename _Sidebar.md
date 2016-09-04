@@ -13,7 +13,7 @@
 1. [Diagramas de Sequência](Diagramas de Sequência)
 2. [Contratos de operação](https://github.com/Desenho-2016/SiCAD/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 3. [Modelo de Domínio](https://github.com/Desenho-2016/SiCAD/wiki/Modelo-de-Dom%C3%ADnio)
-4. [Documento de Arquitetura]
+4. [Documento de Arquitetura](https://github.com/Desenho-2016/SiCAD/wiki/Documento-de-Arquitetura)
 
 **Implementação**
 
