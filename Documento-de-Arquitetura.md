@@ -1,7 +1,8 @@
 ### Histórico de Revisão
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
-05/09|0.1|Versão Inicial| Sabryna Sousa |
+04/09|0.1|Versão Inicial| Sabryna Sousa |
+05/09|0.2|Casos de Uso | Sabryna Sousa
 
 ### 1. Introdução
 
@@ -41,16 +42,25 @@ O diagrama encontra-se no [Documento de Casos de Uso](https://github.com/Desenho
 
 #### 4.3 Especificação dos Casos de Uso
 
-1. Efetuar _Login_
-2. Cadastrar Usuário
-3. Manter Disciplina
-4. Confirmar Alterações
-5. Projetar Comparativo de Notas
-6. Cadastrar Notas
-7. Comentar Disciplina
-8. Avaliar Comentários
-9. Excluir Usuário
-10. Projetar Gráfico de Histórico de Disciplina
+1. Efetuar _Login_ : Este caso de uso é destinado ao administrador e aos usuários, para que efetuem _login_ e tenham acesso as funcionalidades do sistema. 
+
+2. Cadastrar Usuário: Este caso de uso tem como funcionalidade o cadastro de novos usuários no SiCAD.
+
+3. Manter Disciplina: Este caso de uso é destinado para a inclusão, edição e exclusão de novas disciplinas no sistema.
+
+4. Confirmar Alterações: Este caso de uso é destinado ao administrador, para que o mesmo aprove qualquer alteração feita nas disciplinas do sistema.
+
+5. Projetar Comparativo de Notas: Este caso de uso tem como funcionalidade a projeção das notas do usuário e as presentes no sistema.
+
+6. Cadastrar Notas: Este caso de uso é destinado ao cadastro de notas nas disciplinas do sistema.
+
+7. Comentar Disciplina: Este caso de uso é destinado aos usuários que querem deixar algum comentário nas disciplinas do sistema.
+
+8. Avaliar Comentários: Este caso de uso é destinado ao administrador, que avalia os comentários feitos pelos usuários.
+
+9. Excluir Usuário: Este caso de uso é destinado para a exclusão de um usuário do sistema, podendo ser feito tanto pelo próprio usuário, quanto pelo administrador.
+
+10. Projetar Gráfico de Histórico de Disciplina: Este caso de uso tem como funcionalidade a visualização de um histórico de desempenho em determinada disciplina.
 
 #### 5. Visão Lógica
 
