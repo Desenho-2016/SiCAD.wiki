@@ -6,6 +6,7 @@ Data | Versão | Descrição | Autor |
 26/08|1.2|Complementação de tópicos, correção de textos e correção do sumário|Nicácio Arruda
 26/08|1.3|Finalização do documento|Nicácio Arruda
 28/08|1.4|Revisão do documento|Sabryna Sousa
+04/09|1.5|Revisão| Ruan N. Herculano Pereira
 
 ----
 
