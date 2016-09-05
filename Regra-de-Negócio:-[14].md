@@ -1,6 +1,6 @@
 ## RN14: Gráfico de barras
 
-É gerado um Gráfico de Barras para um comparativo de qualquer espácie.
+É gerado um Gráfico de Barras para um comparativo de qualquer espécie.
 
 ### Sumário de Regras de Negócio
 
