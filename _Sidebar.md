@@ -1,20 +1,34 @@
-**Fase de Concepção**
+**Modelagem de Negócio**
+
+1. [Regras de Negócio](https://github.com/Desenho-2016/Desenho/wiki/Regras-do-neg%C3%B3cio)
+2. [Modelo de Domínio](https://github.com/Desenho-2016/SiCAD/wiki/Modelo-de-Dom%C3%ADnio)
+3. [Glossário](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio)
+
+**Requisitos**
 
 1. [Documento de Visão](https://github.com/Desenho-2016/Desenho/wiki/Documento-de-Vis%C3%A3o)
-2. [Plano de Iteração](https://github.com/Desenho-2016/SiCAD/wiki/Plano-de-Itera%C3%A7%C3%A3o)
-3. [Regras de Negócio](https://github.com/Desenho-2016/Desenho/wiki/Regras-do-neg%C3%B3cio)
-4. [Casos de Uso](https://github.com/Desenho-2016/Desenho/wiki/Documento-de-caso-de-Uso)
-5. [Glossário](https://github.com/Desenho-2016/Desenho/wiki/Gloss%C3%A1rio)
-6. [Especificações Suplementares](https://github.com/Desenho-2016/Desenho/wiki/Especifica%C3%A7%C3%B5es-Suplementares)
-7. [Cronograma](https://github.com/Desenho-2016/SiCAD/wiki/Cronograma)
+2. [Casos de Uso](https://github.com/Desenho-2016/Desenho/wiki/Documento-de-caso-de-Uso)
+3. [Especificações Suplementares](https://github.com/Desenho-2016/Desenho/wiki/Especifica%C3%A7%C3%B5es-Suplementares)
+4. [Contratos de operação](https://github.com/Desenho-2016/SiCAD/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
 
-**Fase Elaboração**
 
-1. [Diagramas de Sequência](Diagramas de Sequência)
-2. [Contratos de operação](https://github.com/Desenho-2016/SiCAD/wiki/Contratos-de-Opera%C3%A7%C3%A3o)
-3. [Modelo de Domínio](https://github.com/Desenho-2016/SiCAD/wiki/Modelo-de-Dom%C3%ADnio)
-4. [Documento de Arquitetura](https://github.com/Desenho-2016/SiCAD/wiki/Documento-de-Arquitetura)
+**Design**
 
-**Implementação**
+1. [Documento de Arquitetura](https://github.com/Desenho-2016/SiCAD/wiki/Documento-de-Arquitetura)
+2. [Diagramas de Sequência](Diagramas de Sequência)
+3. [Folha de Estilo](https://github.com/Desenho-2016/SiCAD/wiki/Folha-de-Estilo)
 
-1. [Folha de Estilo](https://github.com/Desenho-2016/SiCAD/wiki/Folha-de-Estilo)
+
+**Gerência de Projeto**
+
+2. [Cronograma](https://github.com/Desenho-2016/SiCAD/wiki/Cronograma)
+
+**Planos de Iteração**
+
+1. [Plano de Iteração](https://github.com/Desenho-2016/SiCAD/wiki/Plano-de-Itera%C3%A7%C3%A3o)
+
+
+
+
+
+
