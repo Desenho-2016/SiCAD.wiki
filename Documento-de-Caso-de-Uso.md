@@ -11,7 +11,7 @@ Este documento visa expor as funcionalidades previstas no sistema SiCAD, de form
 
 ## Diagrama de Caso de Uso 
 
-![](https://github.com/Desenho-2016/Desenho/wiki/img/UseCase Diagram 1.2.png)
+![](https://github.com/Desenho-2016/Desenho/wiki/img/UseCase Diagram 1.3.png)
 
 ## Especificação de Casos de Uso
 
