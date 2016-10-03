@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor |
 26/08|0.1|Versão Inicial| Pedro Sales |
 28/08|0.8|Exposição de Diagrama e Especificação dos Casos de Uso| Pedro Sales|
 30/08|1.0|Atualização do Diagrama e Especificações| Pedro Sales|
+03/10|1.1|Atualização dos Casos de Uso| Sabryna Sousa|
 
 ## Introdução 
 
