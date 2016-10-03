@@ -4,6 +4,7 @@ Data | Versão | Descrição | Autor |
 31/08|0.3|Versão Inicial| Ruan Nawe |
 01/09|0.4|Evolução do contrato de operação| Pedro Sales |
 01/09|1.0|Atualização das Pré- Condições e Pós-Condições| Pedro Sales |
+03/09|1.1|Atualização das Pré- Condições | Ruan N. Herculano Pereira|
 
 ### Dados da Operação
 
@@ -17,6 +18,8 @@ Data | Versão | Descrição | Autor |
 ### Pré-Condições
 
 * Um administrador preveamente cadastrado já acessou o sistema e acessou a página de listagem das disciplinas e clicou na opão "excluir disciplina".
+
+* Um usuário preveamente cadastrado precisa ter permissão de administrador para poder excluir uma disciplina.
 
 ### Pós-Condições
 
