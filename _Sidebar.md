@@ -28,8 +28,7 @@
 1. [Iteração 1](https://github.com/Desenho-2016/SiCAD/wiki/Itera%C3%A7%C3%A3o-1)
 2. [Iteração 2](https://github.com/Desenho-2016/SiCAD/wiki/Itera%C3%A7%C3%A3o-2)
 3. [Iteração 3](https://github.com/Desenho-2016/SiCAD/wiki/Itera%C3%A7%C3%A3o-3)
-
-
+4. [Iteração 4](https://github.com/Desenho-2016/SiCAD/wiki/Itera%C3%A7%C3%A3o-4)
 
 
 
