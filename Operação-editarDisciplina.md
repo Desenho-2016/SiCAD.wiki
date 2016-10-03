@@ -17,7 +17,7 @@ Data | Versão | Descrição | Autor |
 
 * Um usuário preveamente cadastrado já acessou o sistema e acessou a página de visualização de uma disciplina e selecionou a opção "Editar"
 
-* Um usuário preveamente cadastrado precisa ter permissão de administrador para poder cadastrar uma disciplina.
+* Um usuário preveamente cadastrado precisa ter permissão de administrador para poder editar uma disciplina.
 
 ### Pós-Condições
 
