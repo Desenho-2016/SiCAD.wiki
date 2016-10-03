@@ -66,4 +66,4 @@ O diagrama encontra-se no [Documento de Casos de Uso](https://github.com/Desenho
 
 #### 5.1 Diagrama de Classes
 
-![Diagrama de Classes](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/DiagramadeClasses.png)
+![Diagrama de Classes](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/DiagramadeClasses2.png)
