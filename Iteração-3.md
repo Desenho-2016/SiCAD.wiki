@@ -16,7 +16,7 @@ Início| Término | Atividade | Responsável |
 :----:|:-------:|:---------:|:-----------:|
 02/09 | 02/09   | Reunião para definir tarefas | Todos
 02/09 | 02/09   | Priorizar Casos de Uso | Todos
-03/09 | ----    | Implementar Casos de Uso priorizados | Todos
+03/09 | 23/09   | Implementar Casos de Uso priorizados | Todos
 
 
 #### 2.2 Artefatos Produzidos
