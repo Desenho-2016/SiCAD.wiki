@@ -15,8 +15,9 @@
 **Design**
 
 1. [Documento de Arquitetura](https://github.com/Desenho-2016/SiCAD/wiki/Documento-de-Arquitetura)
-2. [Diagramas de Sequência](Diagramas de Sequência)
-3. [Folha de Estilo](https://github.com/Desenho-2016/SiCAD/wiki/Folha-de-Estilo)
+2. [Diagrama de Classes](https://github.com/Desenho-2016/SiCAD/wiki/Diagrama-de-Classes)
+3. [Diagramas de Sequência](Diagramas de Sequência)
+4. [Folha de Estilo](https://github.com/Desenho-2016/SiCAD/wiki/Folha-de-Estilo)
 
 
 **Gerência de Projeto**
