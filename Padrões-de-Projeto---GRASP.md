@@ -24,3 +24,10 @@ Figura 2._Aplicação do padrão Creator em um modelo estático_
 ## Especialista na Informação
 
 Seguindo pelo mesmo contexto abordado acima, supondo que objetos precisam ser capazes de referenciar um Comentário em particular, a partir de uma chave (idComentário, por exemplo), deve existir um objeto que conheça Comentário, e que contenha as informações pertinentes a ele. O objeto que cumpre com os requisitos estabelecidos e conhece Comentário é novamente Disciplina, pois Disciplina conhece todos os Comentários que possuí, deste modo pode assumir essa responsabilidade.
+
+## Controller.
+De acordo com o princípio de Separação Modelo-Visão, sabe-se que objetos da camada View não devem conter lógica de aplicação ou "negócio". Assim, quando objetos da camada View nessecitam de realizar tarefas que envolvem lógica de aplicação, necessita-se delegar (enviar a tarefa para outro objeto) a solicitação para objetos do domínio, da camada de domínio.
+
+O padrão Controller é utilizado para conectar a camada View e a camada de domínio (Model), seguindo o padrão MVC já previamente estabelecido no [Documento de Arquitetura](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Documento-de-Arquitetura). 
+Para cada Model, utilizou-se uma Controller, e cada Controller é responsável por receber todas as requisições do usuário. Seus métodos, chamados actions, são responsáveis pela página, controlando qual model usar e qual view mostrar ao usuário.
+
