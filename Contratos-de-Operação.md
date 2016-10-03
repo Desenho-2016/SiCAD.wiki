@@ -3,6 +3,7 @@ Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
 31/08|0.5|Versão Inicial| Ruan Nawe |
 01/09|1.0|Atualização dos nomes dos Contratos de Operação| Pedro Sales|
+03/09|1.1|Atualização das Pré- Condições | Ruan N. Herculano Pereira|
 
 # Contratos de Operação
 
