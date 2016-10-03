@@ -34,3 +34,5 @@ Este documento visa expor as funcionalidades previstas no sistema SiCAD, de form
 > UC-09: [Excluir Usuário](UC-09)
 
 > UC-10: [Projetar Gráfico de Histórico de Disciplina](UC-10)
+
+> UC-11: [Visualizar Disciplina](UC-11)
