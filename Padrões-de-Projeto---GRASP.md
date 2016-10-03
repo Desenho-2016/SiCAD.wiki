@@ -13,11 +13,11 @@ Nesse relacionamento, Comentário será sempre parte de Disciplina, e Disciplina
 A decisão de projeto adotada pode ser melhore representada pela visualização dos diagramas parciais de sequencia e de classe.
  
 
-
+![](https://github.com/Desenho-2016/SiCAD/wiki/Sequencia_Criador.png)
 Figura 1._Aplicação do padrão Creator em um modelo dinamico_
 
 
-![](https://github.com/Desenho-2016/SiCAD/wiki/Class Diagram.png)
+![](https://github.com/Desenho-2016/SiCAD/wiki/Class_Diagram.png)
 Figura 2._Aplicação do padrão Creator em um modelo estático_
 
 
