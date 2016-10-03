@@ -17,7 +17,7 @@ A decisão de projeto adotada pode ser melhore representada pela visualização 
 Figura 1._Aplicação do padrão Creator em um modelo dinamico_
 
 
-
+![](https://github.com/Desenho-2016/SiCAD/wiki/Class Diagram.png)
 Figura 2._Aplicação do padrão Creator em um modelo estático_
 
 
