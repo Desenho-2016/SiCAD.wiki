@@ -1,7 +1,7 @@
 ### Histórico de Revisão
 Data | Versão | Descrição | Autor |
 :---:|:------:|:---------:|:-----:|
-31/08|0.1|Versão Inicial| Sabryna Sousa |
+02/10|0.1|Versão Inicial| Sabryna Sousa |
 
 
 ## 1. Introdução
