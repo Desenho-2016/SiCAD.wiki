@@ -31,3 +31,6 @@ De acordo com o princípio de Separação Modelo-Visão, sabe-se que objetos da 
 O padrão Controller é utilizado para conectar a camada View e a camada de domínio (Model), seguindo o padrão MVC já previamente estabelecido no [Documento de Arquitetura](https://github.com/DesenhoDeSofwareUNB/SisGP/wiki/Documento-de-Arquitetura). 
 Para cada Model, utilizou-se uma Controller, e cada Controller é responsável por receber todas as requisições do usuário. Seus métodos, chamados actions, são responsáveis pela página, controlando qual model usar e qual view mostrar ao usuário.
 
+O padrão Controller pode ser melhor compreendido apartir do Diagrama de Sequência abaixo:
+
+![](https://github.com/Desenho-2016/SiCAD/wiki/img/Diagrama de Sequencia MVC - RubyonRails.png)
