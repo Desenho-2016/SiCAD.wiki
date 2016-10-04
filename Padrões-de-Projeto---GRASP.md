@@ -34,3 +34,14 @@ Para cada Model, utilizou-se uma Controller, e cada Controller é responsável p
 O padrão Controller pode ser melhor compreendido apartir do Diagrama de Sequência abaixo:
 
 ![](https://github.com/Desenho-2016/SiCAD/wiki/img/Diagrama de Sequencia MVC - RubyonRails.png)
+
+1 - O navegador faz uma solicitação HTTP GET para a url "/ users". Então busca-se em meio as rotas a rota específica.
+2 - A requisição GET encontra na rota "/users" possui "users#index". Neste momento busca-se na Controller de Usuário, users_controller e executar a action index.
+3 - A variável de escopo @user recebe User.all, recebendo todos os objetos da classe User, no entanto, a Controller não sabe o que é user. Então a Controller olha para a Model User e a distingue.
+4 - A Model, em seguida, confirma a Controller sobre a existencia de User.
+5 - Agora que a Controller pode compreender @users = User.all. Como a action index é um padrão no Rails, ele cria automaticamente o template "index.html.erb".
+6 - Finalmente, a View ("index.html.erb") envia a Model como uma resposta HTML para o navegador.
+
+
+
+
