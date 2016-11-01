@@ -32,4 +32,5 @@
 
 **Padrões de Projeto**
 
-4. [GRASP](https://github.com/Desenho-2016/SiCAD/wiki/Padr%C3%B5es-de-Projeto---GRASP)
+1. [GRASP](https://github.com/Desenho-2016/SiCAD/wiki/Padr%C3%B5es-de-Projeto---GRASP)
+2. [GoF](https://github.com/Desenho-2016/SiCAD/wiki/GoF)
