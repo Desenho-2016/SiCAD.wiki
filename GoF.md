@@ -26,14 +26,14 @@ Nesta aplicação, é verificado se já foi criada uma sessão para o usuário l
 
 ## 2. _Strategy_
 
-### 1.1 Diagrama de Classes
+### 2.1 Diagrama de Classes
 
 ![](http://imageshack.com/a/img923/1217/XDhl4G.png)
 
-### 1.2 Diagrama de Sequência
+### 2.2 Diagrama de Sequência
 
 
-## 2. Referências
+## 3. Referências
 
 [http://www.devmedia.com.br/padrao-de-projeto-singleton-em-java/26392](http://www.devmedia.com.br/padrao-de-projeto-singleton-em-java/26392)
 
