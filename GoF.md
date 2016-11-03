@@ -34,8 +34,12 @@ A solução para esse problema é a aplicação da herança, ela pode ser aplica
 
 ![](http://imageshack.com/a/img921/7417/JKfvYp.png)
 
+Um dos problemas dessa solução é a explosão de subclasses que vai acontecer, devido às várias possibilidades de implementação. Para uma solução otimizada é necessário manter a mesma instância de Menção sem duplicar o código. Ao analisar melhor, conclui-se que a herança não é a melhor abordagem para resolver esse problema, é necessário uma solução que permita que diferentes algoritmos de cálculo de menção possam ser utilizados pela classe Menção. Adicionalmente, é desejável que não haja duplicação de código e que o mesmo algoritmo de cálculo possa ser utilizado por diferentes disciplinas. 
+
+A solução que se encaixa nos requisitos é aplicar o padrão Strategy, de modo que, a classe Menção delegue a lógica de cálculo para a instância de uma classe que a compõe. Dessa forma, para trocar o comportamento do cálculo do valor do estacionamento, basta trocar a classe que está o componto. Essa classe também poderia ser parametrizada e ser reutilizada no contexto de diversas disciplinas.
 
 ![](http://imageshack.com/a/img923/1217/XDhl4G.png)
+
 ### 2.2 Diagrama de Sequência
 
 
