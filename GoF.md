@@ -27,9 +27,15 @@ Nesta aplicação, é verificado se já foi criada uma sessão para o usuário l
 ## 2. _Strategy_
 
 ### 2.1 Diagrama de Classes
+Na Universidade de brasília cada professor pode escolher a forma pela qual irá calcular a menção de sua disciplina. Desta forma o cálculo da menção pode variar em diversos aspectos, como por exemplo, a menção pode ser calculada utilizando raiz quadrada, média simples. média ponderada, e outros tipos. O código em si poderia ser efetuado na classe Menção, de modo que o método de cálculo seria composto por várias estruturas condicionais. Dessa forma o código ficaria longo e complicado de se entender, além disso, com o acréscimo de novas disciplinas a manutenibilidade desse sistema ficaria bem cara, uma vez que essa solução não iria escalar para um número grande de disciplinas.
+
+
+A solução para esse problema é a aplicação da herança, ela pode ser aplicada para dividir a lógica. Neste caso cria-se uma superclasse em que o cálculo do valor da menção seria representado por um método abstrato, o qual seria implementado pelas subclasses com cada variação. A implementação ficaria da seguinte forma:
+
+![](http://imageshack.com/a/img921/7417/JKfvYp.png)
+
 
 ![](http://imageshack.com/a/img923/1217/XDhl4G.png)
-
 ### 2.2 Diagrama de Sequência
 
 
