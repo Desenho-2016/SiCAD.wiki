@@ -42,8 +42,16 @@ A solução que se encaixa nos requisitos é aplicar o padrão Strategy, de modo
 
 
 ### 1.3 Código Implementado
-![](http://imageshack.com/a/img923/9154/Q5l9fy.png)
 
+#### Interface a partir de Módulos como mixins
+
+![](http://imageshack.com/a/img922/5751/LjjQVM.jpg)
+
+#### Classes Concretas
+
+![](http://imageshack.com/a/img923/3580/OGdAcC.jpg)
+
+![](http://imageshack.com/a/img924/5321/DLCFT1.jpg)
 
 ## 3. Referências
 
