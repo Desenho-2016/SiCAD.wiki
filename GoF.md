@@ -40,7 +40,9 @@ A solução que se encaixa nos requisitos é aplicar o padrão Strategy, de modo
 
 ![](http://imageshack.com/a/img923/1217/XDhl4G.png)
 
-### 2.2 Diagrama de Sequência
+
+### 1.3 Código Implementado
+![](http://imageshack.com/a/img923/9154/Q5l9fy.png)
 
 
 ## 3. Referências
