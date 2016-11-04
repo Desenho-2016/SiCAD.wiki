@@ -9,7 +9,9 @@
 
 "O padrão Singleton permite criar objetos únicos para os quais há apenas uma instância."
 
-Nesta aplicação, é verificado se já foi criada uma sessão para o usuário logado, e caso não tenha sido, é criada uma única sessão para ele.
+Nesta aplicação, o objeto _Session_ é instanciado uma vez, e acessado sempre que um usuário tenta se logar. Ocorre uma verificação, na qual o usuário é armazenado dentro da instância de _Session_, caso tenha informado os dados corretos.Neste caso, ele é logado com sucesso na aplicação.
+
+No logout, a mesma instância de _Session_ é novamente chamada, e o usuário lá armazenado é destruído. Além disso, a instância é chamada em algumas páginas e controladoras, para verificar se há um usuário logado ou se ele tem permissão para acessar determinado conteúdo.
 
 ### 1.1 Diagrama de Classes
 
