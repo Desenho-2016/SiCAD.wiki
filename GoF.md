@@ -1,5 +1,7 @@
 [1. _Singleton_](#1-singleton)
+
 [2. _Strategy_](#2-strategy)
+
 [3. Referências](#3-referências)
 
 ----
