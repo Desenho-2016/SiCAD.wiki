@@ -1,6 +1,6 @@
-[1. Singleton](#1-singleton)
-
-[2. Referências](#2-referências)
+[1. _Singleton_](#1-singleton)
+[2. _Strategy_](#2-strategy)
+[3. Referências](#3-referências)
 
 ----
 ## 1. _Singleton_
@@ -11,13 +11,9 @@ Nesta aplicação, é verificado se já foi criada uma sessão para o usuário l
 
 ### 1.1 Diagrama de Classes
 
-![](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/diagramasingleton.png)
+![](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/singleton.png)
 
-### 1.2 Diagrama de Sequência
-
-![](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/sequenciasingleton.png)
-
-### 1.3 Código Implementado
+### 1.2 Código Implementado
 
 ![](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/sessionshelper.png)
 ![](https://raw.githubusercontent.com/wiki/Desenho-2016/SiCAD/img/sessionscontroller.png)
@@ -41,13 +37,12 @@ A solução que se encaixa nos requisitos é aplicar o padrão Strategy, de modo
 ![](http://imageshack.com/a/img923/1217/XDhl4G.png)
 
 
-### 1.3 Código Implementado
+### 2.2 Código Implementado
 
 #### Classe principal composta pela interface
 ![](http://imageshack.com/a/img924/1522/rchddG.jpg)
 
 Classe Mention delegando para uma classe que a compõe o cálculo
-
 
 
 #### Interface a partir de Módulos como mixins
@@ -63,8 +58,6 @@ Classes que implementam o método calcular declarado na interface
 ![](http://imageshack.com/a/img923/3580/OGdAcC.jpg)
 
 ![](http://imageshack.com/a/img922/5751/LjjQVM.jpg)
-
-
 
 ## 3. Referências
 
