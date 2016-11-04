@@ -43,11 +43,22 @@ A solução que se encaixa nos requisitos é aplicar o padrão Strategy, de modo
 
 ### 1.3 Código Implementado
 
+#### Classe principal composta pela interface
+![](http://imageshack.com/a/img924/1522/rchddG.jpg)
+
+Classe Mention delegando para uma classe que a compõe o cálculo
+
+
+
 #### Interface a partir de Módulos como mixins
 
 ![](http://imageshack.com/a/img924/5321/DLCFT1.jpg)
 
+A interface MentionCalculate abstrai o algoritmo de cálculou
+
 #### Classes Concretas
+
+Classes que implementam o método calcular declarado na interface
 
 ![](http://imageshack.com/a/img923/3580/OGdAcC.jpg)
 
