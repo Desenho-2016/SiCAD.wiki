@@ -1,12 +1,6 @@
-### Histórico de Revisão
-Data | Versão | Descrição | Autor |
-:---:|:------:|:---------:|:-----:|
-31/08|0.1|Versão Inicial| Sabryna Sousa |
-
-
 ## 1. Introdução
 
-Este documento tem como objetivo descrever as tarefas a serem realizadas durante a iteração 3 na fase de Elaboração do Sistema de Compartilhamento e Avaliação de Desempenho (SiCAD).
+Este documento tem como objetivo descrever as tarefas a serem realizadas durante a iteração 3 na fase de Elaboração do projeto Landing Page Generator.
 
 ## 2. Plano
 
@@ -23,24 +17,27 @@ Início| Término | Atividade | Responsável |
 
 Nome | Descrição do Artefato | Responsável
 :---:|---------------------|:----------:
-Cronograma |Ferramenta de gestão que contém detalhamento das atividades a serem realizadas| Sabryna
-Documento de Visão |Fornece uma visão geral do projeto para todos os envolvidos| Nicácio Arruda e Sabryna Sousa
-Plano de Iteração |Planejamento das atividades divididas em iterações| Sabryna Sousa
-Especificação de Casos de Uso |Uma descrição completa das funcionalidades a serem implementadas| Pedro Sales
-Diagrama de Casos de Uso |Conjunto de casos de uso| Pedro Sales
-Regras de Negócio |São declarações que ditam como um domínio ou negócio pode operar| Ruan Nawe
-Especificação Suplementar |Especifica requisitos do sistema| Nicáco Arruda
-Glossário |É uma lista de termos relevantes para o projeto e suas definições| Ruan Nawe
+Cronograma |Ferramenta de gestão que contém detalhamento das atividades a serem realizadas| Nicácio Arruda
+Documento de Visão |Fornece uma visão geral do projeto para todos os envolvidos|Jhonatan Alves
+Plano de Iteração |Planejamento das atividades divididas em iterações| Nicácio Arruda
+Especificação de Casos de Uso |Uma descrição completa das funcionalidades a serem implementadas| Caio 
+Diagrama de Casos de Uso |Conjunto de casos de uso| Vinícius Pinheiro
+Regras de Negócio |São declarações que ditam como um domínio ou negócio pode operar| Lucas Andrade
+Especificação Suplementar |Especifica requisitos do sistema| Gesiel
 Modelo de Domínio|Representação visual de classes conceituais|Nicácio Arruda
-Contrato de Operação|Descrição detalhada das operações do sistema|Ruan Nawe
-Diagrama de Classes|Representação das classes|Sabryna
-Diagrama de Sequência|Representa a sequência de mensagens trocadas entre os objetos do sistema|Pedro Sales
+Contrato de Operação|Descrição detalhada das operações do sistema|Vinícius Carvalho
+Diagrama de Classes|Representação das classes|Nicácio e Júlio
 
 ## 3. Casos de Uso
 
-Caso de uso a ser implementado:
+Casos de uso a serem implementado:
 
-* UC-03: Manter Disciplina
+* UC-01: Manter Usuário
+* UC-02: Fazer Login 
+* UC-03: Manter LandingPage
+* UC-04: Listar LandingPage
+* UC-05: Visualizar Leads
+* UC-06: Realizar Tracking
 
 ## 4. Critérios de Avaliação
 
