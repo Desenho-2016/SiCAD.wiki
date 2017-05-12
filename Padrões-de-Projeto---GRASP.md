@@ -33,7 +33,7 @@ Para cada Model, utilizou-se uma Controller, e cada Controller é responsável p
 
 O padrão Controller pode ser melhor compreendido apartir do Diagrama de Sequência abaixo:
 
-![](https://github.com/Desenho-2016/SiCAD/wiki/img/Diagrama de Sequencia MVC - RubyonRails.png)
+![](https://github.com/Desenho-2016/SiCAD/wiki/img/Diagrama-de-Sequencia-MVC-RubyonRails.png)
 
 1 - O navegador faz uma solicitação HTTP GET para a url "/ users". Então busca-se em meio as rotas a rota específica.
 
